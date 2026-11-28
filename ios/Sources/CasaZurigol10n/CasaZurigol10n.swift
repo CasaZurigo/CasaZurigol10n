@@ -7,8 +7,6 @@
 
 import Foundation
 
-public let casaZurigol10n = Bundle.casaZurigol10n
-
 extension Foundation.Bundle {
     private class BundleFinder {}
 
@@ -83,15 +81,3 @@ public func tr(_ key: StaticString, _ args: CVarArg...) -> LocalizedStringResour
         comment: nil
     )
 }
-
-// swiftlint:disable convenience_type
-private final class BundleToken {
-    static let bundle: Bundle = {
-        #if SWIFT_PACKAGE
-            return Bundle.module
-        #else
-            return Bundle(for: BundleToken.self)
-        #endif
-    }()
-}
-// swiftlint:enable convenience_type
