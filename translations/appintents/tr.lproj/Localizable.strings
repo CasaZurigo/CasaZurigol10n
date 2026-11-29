@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld yer";
+"${target} öffnen" = "${target} öğesini aç";
+"Name" = "Ad";
+"Ort" = "Yer";
+"Ort öffnen" = "Yeri aç";
+"Postleitzahl" = "Posta kodu";
+"Region" = "Bölge";
+"Strasse" = "Sokak";
+"Typ" = "Tür";

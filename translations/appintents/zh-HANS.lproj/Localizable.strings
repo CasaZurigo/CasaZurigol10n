@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld 个地点";
+"${target} öffnen" = "打开 ${target}";
+"Name" = "名称";
+"Ort" = "地点";
+"Ort öffnen" = "打开地点";
+"Postleitzahl" = "邮政编码";
+"Region" = "地区";
+"Strasse" = "街道";
+"Typ" = "类型";

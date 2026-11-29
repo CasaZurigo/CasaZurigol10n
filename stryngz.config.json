@@ -15,32 +15,85 @@
     "ko",
     "pl"
   ],
-  "source": {
-    "path": "./translations/reactnative/de.json",
-    "type": "json"
-  },
-  "outputs": [
+  "catalogs": [
     {
-      "type": "strings",
-      "path": "./translations/ios/{lang}.lproj/Localizable.strings"
+      "source": {
+        "path": "./translations/reactnative/de.json",
+        "type": "json"
+      },
+      "outputs": [
+        {
+          "type": "strings",
+          "path": "./translations/ios/{lang}.lproj/Localizable.strings"
+        },
+        {
+          "type": "json",
+          "path": "./translations/reactnative/{lang}.json"
+        }
+      ],
+      "include": ["../android/**/*.{ts,tsx,js,jsx}", "../ios/**/*.swift"],
+      "exclude": [
+        "../android/node_modules/**",
+        "../android/.expo/**",
+        "../android/assets/**",
+        "../ios/CasaZurigo.xcodeproj/**",
+        "../ios/CasaZurigo/Assets.xcassets/**"
+      ],
+      "extractPattern": "tr\\(\\s*(?:\"([^\"]*)\"|'([^']*)'|`([^`]*)`)\\s*[,)]"
     },
     {
-      "type": "json",
-      "path": "./translations/reactnative/{lang}.json"
+      "source": {
+        "path": "./translations/appintents/de.lproj/Localizable.strings",
+        "type": "strings"
+      },
+      "outputs": [
+        {
+          "type": "strings",
+          "path": "./translations/appintents/{lang}.lproj/Localizable.strings"
+        }
+      ],
+      "include": ["../ios/CasaZurigo/**/*.swift"],
+      "extractPattern": "(?<![\\w.])(?:LocalizedStringResource|IntentDescription|IntentDialog|Summary)\\(\\s*\"((?:[^\"\\\\\\n]|\\\\.)*)\"\\s*[,)]",
+      "keyReplacements": [
+        {
+          "pattern": "\\\\\\((?:\\\\\\.\\$|\\.)(\\w+)\\)",
+          "replacement": "${$1}"
+        },
+        {
+          "pattern": "\\\\\\(placeholder:\\s*\\.int\\)",
+          "replacement": "%lld"
+        }
+      ]
+    },
+    {
+      "source": {
+        "path": "./translations/appintents/de.lproj/AppShortcuts.strings",
+        "type": "strings"
+      },
+      "outputs": [
+        {
+          "type": "strings",
+          "path": "./translations/appintents/{lang}.lproj/AppShortcuts.strings"
+        }
+      ],
+      "include": ["../ios/CasaZurigo/**/*.swift"],
+      "extractPattern": "\"((?:[^\"\\\\\\n]|\\\\.)*?\\\\\\(\\.applicationName\\)(?:[^\"\\\\\\n]|\\\\.)*)\"",
+      "keyReplacements": [
+        {
+          "pattern": "\\\\\\((?:\\\\\\.\\$|\\.)(\\w+)\\)",
+          "replacement": "${$1}"
+        }
+      ]
     }
   ],
-  "include": ["../android/**/*.{ts,tsx,js,jsx}", "../ios/**/*.swift", "../scripts/ios-strings-generator.ts"],
-  "extractPattern": "tr\\(\\s*(?:\"([^\"]*)\"|'([^']*)'|`([^`]*)`)\\s*[,)]",
-  "exclude": [
-    "../android/node_modules/**",
-    "../android/.expo/**",
-    "../android/assets/**",
-    "../ios/CasaZurigo.xcodeproj/**",
-    "../ios/CasaZurigo/Assets.xcassets/**"
-  ],
   "translations": [
-    { "provider": "deepl", "formality": "prefer_less" },
-    { "provider": "google-translate" }
+    {
+      "provider": "deepl",
+      "formality": "prefer_less"
+    },
+    {
+      "provider": "google-translate"
+    }
   ],
   "refiner": {
     "model": "google/gemini-3.8-flash"

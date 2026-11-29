@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld мест";
+"${target} öffnen" = "Открыть ${target}";
+"Name" = "Название";
+"Ort" = "Место";
+"Ort öffnen" = "Открыть место";
+"Postleitzahl" = "Почтовый индекс";
+"Region" = "Регион";
+"Strasse" = "Улица";
+"Typ" = "Тип";

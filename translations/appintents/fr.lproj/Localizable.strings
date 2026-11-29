@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld lieux";
+"${target} öffnen" = "Ouvrir ${target}";
+"Name" = "Nom";
+"Ort" = "Lieu";
+"Ort öffnen" = "Ouvrir le lieu";
+"Postleitzahl" = "Code postal";
+"Region" = "Région";
+"Strasse" = "Rue";
+"Typ" = "Type";

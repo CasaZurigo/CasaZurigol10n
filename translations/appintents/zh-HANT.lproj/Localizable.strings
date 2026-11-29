@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld 個地點";
+"${target} öffnen" = "開啟 ${target}";
+"Name" = "名稱";
+"Ort" = "地點";
+"Ort öffnen" = "開啟地點";
+"Postleitzahl" = "郵遞區號";
+"Region" = "地區";
+"Strasse" = "街道";
+"Typ" = "類型";

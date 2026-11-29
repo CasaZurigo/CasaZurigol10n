@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld locais";
+"${target} öffnen" = "Abrir ${target}";
+"Name" = "Nome";
+"Ort" = "Local";
+"Ort öffnen" = "Abrir local";
+"Postleitzahl" = "Código postal";
+"Region" = "Região";
+"Strasse" = "Rua";
+"Typ" = "Tipo";

@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld개 장소";
+"${target} öffnen" = "${target} 열기";
+"Name" = "이름";
+"Ort" = "장소";
+"Ort öffnen" = "장소 열기";
+"Postleitzahl" = "우편번호";
+"Region" = "지역";
+"Strasse" = "거리";
+"Typ" = "유형";

@@ -1,0 +1,9 @@
+"%lld Orte" = "%lld places";
+"${target} öffnen" = "Open ${target}";
+"Name" = "Name";
+"Ort" = "Place";
+"Ort öffnen" = "Open place";
+"Postleitzahl" = "Zip code";
+"Region" = "Region";
+"Strasse" = "Street";
+"Typ" = "Type";
