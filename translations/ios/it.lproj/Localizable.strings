@@ -1,3 +1,4 @@
+"..." = "...";
 "%@ · bis %@" = "%@ · fino a %@";
 "%@ Einträge hier" = "%@ voci qui";
 "%@ frei" = "%@ liberi";
@@ -69,6 +70,8 @@
 "CasaZurich-Fanartikel kaufen" = "Acquista il merchandising di CasaZurich";
 "Chat löschen" = "Elimina chat";
 "Chat umbenennen" = "Rinomina la chat";
+"Damit du Veranstaltungen in deinen Kalender eintragen kannst." = "Così puoi aggiungere eventi al tuo calendario.";
+"Damit du Veranstaltungen in deinen Kalender eintragen kannst. Deine Termine sehen wir nicht." = "Così puoi aggiungere eventi al tuo calendario. Non vediamo i tuoi appuntamenti.";
 "Danke für dein Trinkgeld und deine Unterstützung für CasaZurich!" = "Grazie per la tua mancia e per il tuo sostegno a CasaZurich!";
 "Das Wichtigste von heute zum Hören oder Lesen." = "Le notizie più importanti di oggi da ascoltare o leggere.";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "Questo contribuirà molto a far andare avanti CasaZurich!";
@@ -79,6 +82,7 @@
 "Datum" = "Data";
 "Dein Tag in Zürich auf einen Blick." = "La tua giornata a Zurigo a colpo d'occhio.";
 "Dein Überblick für heute" = "La tua panoramica di oggi";
+"Deine Postleitzahl für den Recycling-Abholplan." = "Il tuo codice postale per il calendario della raccolta differenziata.";
 "Deine Startseite ist leer" = "La tua Home è vuota";
 "Denkt nach…" = "Sta pensando…";
 "Die lokalen Caches wurden geleert." = "Le cache locali sono state svuotate.";
@@ -201,6 +205,10 @@
 "Kunst" = "Arte";
 "Kürzlich" = "Di recente";
 "Läuft von %@ bis %@" = "È in corso dal %@ al %@";
+"Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Scegli quali fonti di notizie mostrare nel widget.";
+"Lege fest, welche Ortstypen im Widget angezeigt werden." = "Scegli quali tipi di luoghi mostrare nel widget.";
+"Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Scegli quali tipi di raccolta mostrare nel widget.";
+"Lege fest, welche Veranstaltungstypen im Widget angezeigt werden." = "Scegli quali tipi di eventi mostrare nel widget.";
 "Letzte 7 Tage" = "Ultimi 7 giorni";
 "Liegewiese" = "Prato per prendere il sole";
 "Link kann nicht geöffnet werden." = "Impossibile aprire il link.";
@@ -227,6 +235,8 @@
 "Museum" = "Museo";
 "Nachrichten" = "Notizie";
 "Nachrichten suchen" = "Cerca notizie";
+"Nachrichtenquelle" = "Fonte di notizie";
+"Nachrichtenquellen" = "Fonti di notizie";
 "Name" = "Nome";
 "Nein" = "No";
 "Neu generieren" = "Rigenera";
@@ -260,6 +270,7 @@
 "Orte suchen" = "Cerca luoghi";
 "Orte und Veranstaltungen suchen" = "Cerca luoghi ed eventi";
 "Ortstyp" = "Tipo di luogo";
+"Ortstypen" = "Tipi di luoghi";
 "Papier" = "Carta";
 "Park" = "Parco";
 "Parkplatz" = "Parcheggio";
@@ -277,6 +288,8 @@
 "Rechtliches" = "Note legali";
 "Recycling" = "Riciclaggio";
 "Recycling-Termine" = "Date di riciclaggio";
+"Recyclingtyp" = "Tipo di raccolta";
+"Recyclingtypen" = "Tipi di raccolta";
 "Region" = "Regione";
 "Relevanz" = "Rilevanza";
 "Restaurant" = "Ristorante";
@@ -334,6 +347,7 @@
 "Trinkgeld für einen Kaffee" = "Mancia per un caffè";
 "Trinkgeld geben" = "Lascia la mancia";
 "Trinkgeld ist momentan nicht verfügbar" = "La mancia non è disponibile al momento";
+"Typ" = "Tipo";
 "Typ auswählen" = "Scegli il tipo";
 "Überprüfe bitte deine Verbindung und versuche es erneut." = "Controlla la connessione e riprova.";
 "Um dich herum" = "Intorno a te";
@@ -346,6 +360,8 @@
 "Veranstaltungen" = "Eventi";
 "Veranstaltungen können derzeit nicht geladen werden." = "Al momento non è possibile caricare gli eventi.";
 "Veranstaltungen suchen" = "Cerca eventi";
+"Veranstaltungstyp" = "Tipo di evento";
+"Veranstaltungstypen" = "Tipi di eventi";
 "Verfügbare Velos" = "Biciclette disponibili";
 "Verkaufsautomat" = "Distributore automatico";
 "Verlauf" = "Cronologia";
@@ -365,6 +381,10 @@
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest" = "Scegli quali notifiche vuoi ricevere";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest. Wir fragen erst um Erlaubnis, wenn du einen Schalter umlegst." = "Scegli quali notifiche vuoi ricevere. Ti chiederemo il permesso solo quando attiverai un interruttore.";
 "Wähle dein Layout" = "Scegli il tuo layout";
+"Wähle die Nachrichtenquellen aus, die du sehen möchtest." = "Scegli le fonti di notizie che vuoi vedere.";
+"Wähle die Ortstypen aus, die du sehen möchtest." = "Scegli i tipi di luoghi che vuoi vedere.";
+"Wähle die Recyclingtypen aus, die du sehen möchtest." = "Scegli i tipi di raccolta che vuoi vedere.";
+"Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Scegli i tipi di eventi che vuoi vedere.";
 "Wann sind die Schulferien?" = "Quando ci sono le vacanze scolastiche?";
 "Was kann ich dir in Zürich zeigen?" = "Cosa posso farti vedere a Zurigo?";
 "Was steht heute an?" = "Cosa c'è in programma oggi?";
@@ -382,6 +402,8 @@
 "Wie warm ist der Zürichsee?" = "Com'è la temperatura del Lago di Zurigo?";
 "Wie warm ist es gerade in Zürich?" = "Che temperatura c'è adesso a Zurigo?";
 "Willkommen bei CasaZurich" = "Benvenuto su CasaZurich";
+"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen." = "Usiamo la tua posizione per mostrarti bagni, parchi e altro ancora nelle vicinanze.";
+"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen. Das gilt auch für das Widget «Orte in der Nähe»." = "Usiamo la tua posizione per mostrarti bagni, parchi e altro ancora nelle vicinanze. Questo vale anche per il widget «Luoghi nelle vicinanze».";
 "Wir zeigen dir deine Abholtage." = "Ti mostriamo i tuoi giorni di raccolta.";
 "Wo finde ich jetzt einen kostenlosen Parkplatz?" = "Dove posso trovare un parcheggio gratuito adesso?";
 "Wo gibt es Spielplätze in Zürich?" = "Dove si trovano i parchi giochi a Zurigo?";

@@ -29,7 +29,7 @@
       "path": "./translations/reactnative/{lang}.json"
     }
   ],
-  "include": ["../android/**/*.{ts,tsx,js,jsx}", "../ios/**/*.swift"],
+  "include": ["../android/**/*.{ts,tsx,js,jsx}", "../ios/**/*.swift", "../scripts/ios-strings-generator.ts"],
   "extractPattern": "tr\\(\\s*(?:\"([^\"]*)\"|'([^']*)'|`([^`]*)`)\\s*[,)]",
   "exclude": [
     "../android/node_modules/**",

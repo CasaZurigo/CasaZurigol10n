@@ -1,3 +1,4 @@
+"..." = "...";
 "%@ · bis %@" = "%@ · do %@";
 "%@ Einträge hier" = "%@ wpisów tutaj";
 "%@ frei" = "%@ wolnych";
@@ -69,6 +70,8 @@
 "CasaZurich-Fanartikel kaufen" = "Kup gadżety CasaZurich";
 "Chat löschen" = "Usuń czat";
 "Chat umbenennen" = "Zmień nazwę czatu";
+"Damit du Veranstaltungen in deinen Kalender eintragen kannst." = "Dzięki temu możesz dodawać wydarzenia do swojego kalendarza.";
+"Damit du Veranstaltungen in deinen Kalender eintragen kannst. Deine Termine sehen wir nicht." = "Dzięki temu możesz dodawać wydarzenia do swojego kalendarza. Nie widzimy twoich terminów.";
 "Danke für dein Trinkgeld und deine Unterstützung für CasaZurich!" = "Dzięki za napiwek i wsparcie dla CasaZurich!";
 "Das Wichtigste von heute zum Hören oder Lesen." = "Najważniejsze z dzisiejszego dnia do posłuchania lub przeczytania.";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "To bardzo pomoże w dalszym funkcjonowaniu CasaZurich!";
@@ -79,6 +82,7 @@
 "Datum" = "Data";
 "Dein Tag in Zürich auf einen Blick." = "Twój dzień w Zurychu w skrócie.";
 "Dein Überblick für heute" = "Twoje podsumowanie na dziś";
+"Deine Postleitzahl für den Recycling-Abholplan." = "Twój kod pocztowy do harmonogramu odbioru odpadów do recyklingu.";
 "Deine Startseite ist leer" = "Twoja Strona główna jest pusta";
 "Denkt nach…" = "Zastanawia się…";
 "Die lokalen Caches wurden geleert." = "Lokalne pamięci podręczne zostały wyczyszczone.";
@@ -201,6 +205,10 @@
 "Kunst" = "Sztuka";
 "Kürzlich" = "Ostatnio";
 "Läuft von %@ bis %@" = "Trwa od %@ do %@";
+"Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Określ, które źródła aktualności mają być pokazywane w widżecie.";
+"Lege fest, welche Ortstypen im Widget angezeigt werden." = "Określ, które rodzaje miejsc mają być pokazywane w widżecie.";
+"Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Określ, które rodzaje odpadów do recyklingu mają być pokazywane w widżecie.";
+"Lege fest, welche Veranstaltungstypen im Widget angezeigt werden." = "Określ, które rodzaje wydarzeń mają być pokazywane w widżecie.";
 "Letzte 7 Tage" = "Ostatnie 7 dni";
 "Liegewiese" = "Trawnik do opalania";
 "Link kann nicht geöffnet werden." = "Nie można otworzyć linku.";
@@ -227,6 +235,8 @@
 "Museum" = "Muzeum";
 "Nachrichten" = "Aktualności";
 "Nachrichten suchen" = "Szukaj aktualności";
+"Nachrichtenquelle" = "Źródło aktualności";
+"Nachrichtenquellen" = "Źródła aktualności";
 "Name" = "Nazwa";
 "Nein" = "Nie";
 "Neu generieren" = "Wygeneruj ponownie";
@@ -260,6 +270,7 @@
 "Orte suchen" = "Szukaj miejsc";
 "Orte und Veranstaltungen suchen" = "Szukaj miejsc i wydarzeń";
 "Ortstyp" = "Typ miejsca";
+"Ortstypen" = "Rodzaje miejsc";
 "Papier" = "Papier";
 "Park" = "Park";
 "Parkplatz" = "Parking";
@@ -277,6 +288,8 @@
 "Rechtliches" = "Informacje prawne";
 "Recycling" = "Recykling";
 "Recycling-Termine" = "Terminy recyklingu";
+"Recyclingtyp" = "Rodzaj odpadów do recyklingu";
+"Recyclingtypen" = "Rodzaje odpadów do recyklingu";
 "Region" = "Region";
 "Relevanz" = "Trafność";
 "Restaurant" = "Restauracja";
@@ -334,6 +347,7 @@
 "Trinkgeld für einen Kaffee" = "Napiwek na kawę";
 "Trinkgeld geben" = "Daj napiwek";
 "Trinkgeld ist momentan nicht verfügbar" = "Napiwek jest obecnie niedostępny";
+"Typ" = "Typ";
 "Typ auswählen" = "Wybierz typ";
 "Überprüfe bitte deine Verbindung und versuche es erneut." = "Sprawdź, proszę, połączenie i spróbuj jeszcze raz.";
 "Um dich herum" = "Wokół ciebie";
@@ -346,6 +360,8 @@
 "Veranstaltungen" = "Wydarzenia";
 "Veranstaltungen können derzeit nicht geladen werden." = "W tej chwili nie da się załadować wydarzeń.";
 "Veranstaltungen suchen" = "Szukaj wydarzeń";
+"Veranstaltungstyp" = "Rodzaj wydarzenia";
+"Veranstaltungstypen" = "Rodzaje wydarzeń";
 "Verfügbare Velos" = "Dostępne rowery";
 "Verkaufsautomat" = "Automat sprzedający";
 "Verlauf" = "Historia";
@@ -365,6 +381,10 @@
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest" = "Wybierz, jakie powiadomienia chcesz otrzymywać";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest. Wir fragen erst um Erlaubnis, wenn du einen Schalter umlegst." = "Wybierz, jakie powiadomienia chcesz otrzymywać. Poprosimy o zgodę dopiero wtedy, gdy przestawisz przełącznik.";
 "Wähle dein Layout" = "Wybierz swój układ";
+"Wähle die Nachrichtenquellen aus, die du sehen möchtest." = "Wybierz źródła aktualności, które chcesz zobaczyć.";
+"Wähle die Ortstypen aus, die du sehen möchtest." = "Wybierz rodzaje miejsc, które chcesz zobaczyć.";
+"Wähle die Recyclingtypen aus, die du sehen möchtest." = "Wybierz rodzaje odpadów do recyklingu, które chcesz zobaczyć.";
+"Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Wybierz rodzaje wydarzeń, które chcesz zobaczyć.";
 "Wann sind die Schulferien?" = "Kiedy są ferie szkolne?";
 "Was kann ich dir in Zürich zeigen?" = "Co mogę ci pokazać w Zurychu?";
 "Was steht heute an?" = "Co dzisiaj w planach?";
@@ -382,6 +402,8 @@
 "Wie warm ist der Zürichsee?" = "Jaka jest temperatura wody w Jeziorze Zuryskim?";
 "Wie warm ist es gerade in Zürich?" = "Jak ciepło jest teraz w Zurychu?";
 "Willkommen bei CasaZurich" = "Witaj w CasaZurich";
+"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen." = "Korzystamy z twojej lokalizacji, żeby pokazać ci toalety, parki i inne miejsca w pobliżu.";
+"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen. Das gilt auch für das Widget «Orte in der Nähe»." = "Korzystamy z twojej lokalizacji, żeby pokazać ci toalety, parki i inne miejsca w pobliżu. Dotyczy to również widżetu „Miejsca w pobliżu”.";
 "Wir zeigen dir deine Abholtage." = "Pokażemy ci dni odbioru.";
 "Wo finde ich jetzt einen kostenlosen Parkplatz?" = "Gdzie teraz znajdę darmowe miejsce parkingowe?";
 "Wo gibt es Spielplätze in Zürich?" = "Gdzie w Zurychu są place zabaw?";
