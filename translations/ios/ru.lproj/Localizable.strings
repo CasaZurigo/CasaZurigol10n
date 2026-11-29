@@ -1,4 +1,3 @@
-"..." = "...";
 "%@ · bis %@" = "%@ · до %@";
 "%@ Einträge hier" = "%@ записей здесь";
 "%@ frei" = "%@ свободно";
@@ -70,8 +69,6 @@
 "CasaZurich-Fanartikel kaufen" = "Купить мерч CasaZurich";
 "Chat löschen" = "Удалить чат";
 "Chat umbenennen" = "Переименовать чат";
-"Damit du Veranstaltungen in deinen Kalender eintragen kannst." = "Чтобы ты мог добавлять мероприятия в свой календарь.";
-"Damit du Veranstaltungen in deinen Kalender eintragen kannst. Deine Termine sehen wir nicht." = "Чтобы ты мог добавлять мероприятия в свой календарь. Мы не видим твои события.";
 "Danke für dein Trinkgeld und deine Unterstützung für CasaZurich!" = "Спасибо за чаевые и поддержку CasaZurich!";
 "Das Wichtigste von heute zum Hören oder Lesen." = "Самое важное за сегодня — слушай или читай.";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "Это очень поможет CasaZurich продолжать работать!";
@@ -82,7 +79,6 @@
 "Datum" = "Дата";
 "Dein Tag in Zürich auf einen Blick." = "Твой день в Цюрихе как на ладони.";
 "Dein Überblick für heute" = "Твой обзор на сегодня";
-"Deine Postleitzahl für den Recycling-Abholplan." = "Твой почтовый индекс для графика вывоза.";
 "Deine Startseite ist leer" = "Твоя Главная пуста";
 "Denkt nach…" = "Думает…";
 "Die lokalen Caches wurden geleert." = "Локальные кэши были очищены.";
@@ -205,10 +201,6 @@
 "Kunst" = "Искусство";
 "Kürzlich" = "Недавно";
 "Läuft von %@ bis %@" = "Проходит с %@ по %@";
-"Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Укажи, какие источники новостей будут показываться в виджете.";
-"Lege fest, welche Ortstypen im Widget angezeigt werden." = "Укажи, какие типы мест будут показываться в виджете.";
-"Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Укажи, какие типы отходов будут показываться в виджете.";
-"Lege fest, welche Veranstaltungstypen im Widget angezeigt werden." = "Укажи, какие типы мероприятий будут показываться в виджете.";
 "Letzte 7 Tage" = "Последние 7 дней";
 "Liegewiese" = "Лужайка для загара";
 "Link kann nicht geöffnet werden." = "Не удается открыть ссылку.";
@@ -235,8 +227,6 @@
 "Museum" = "Музей";
 "Nachrichten" = "Новости";
 "Nachrichten suchen" = "Искать новости";
-"Nachrichtenquelle" = "Источник новостей";
-"Nachrichtenquellen" = "Источники новостей";
 "Name" = "Имя";
 "Nein" = "Нет";
 "Neu generieren" = "Сгенерировать заново";
@@ -270,7 +260,6 @@
 "Orte suchen" = "Искать места";
 "Orte und Veranstaltungen suchen" = "Искать места и мероприятия";
 "Ortstyp" = "Тип места";
-"Ortstypen" = "Типы мест";
 "Papier" = "Бумага";
 "Park" = "Парк";
 "Parkplatz" = "Парковка";
@@ -288,8 +277,6 @@
 "Rechtliches" = "Правовая информация";
 "Recycling" = "Переработка";
 "Recycling-Termine" = "Даты сбора вторсырья";
-"Recyclingtyp" = "Тип отходов";
-"Recyclingtypen" = "Типы отходов";
 "Region" = "Регион";
 "Relevanz" = "Актуальность";
 "Restaurant" = "Ресторан";
@@ -347,7 +334,6 @@
 "Trinkgeld für einen Kaffee" = "Чаевые на кофе";
 "Trinkgeld geben" = "Оставить чаевые";
 "Trinkgeld ist momentan nicht verfügbar" = "Чаевые сейчас недоступны";
-"Typ" = "Тип";
 "Typ auswählen" = "Выбрать тип";
 "Überprüfe bitte deine Verbindung und versuche es erneut." = "Проверь, пожалуйста, подключение и попробуй ещё раз.";
 "Um dich herum" = "Вокруг тебя";
@@ -360,8 +346,6 @@
 "Veranstaltungen" = "Мероприятия";
 "Veranstaltungen können derzeit nicht geladen werden." = "Сейчас мероприятия не загружаются.";
 "Veranstaltungen suchen" = "Искать мероприятия";
-"Veranstaltungstyp" = "Тип мероприятия";
-"Veranstaltungstypen" = "Типы мероприятий";
 "Verfügbare Velos" = "Доступные велосипеды";
 "Verkaufsautomat" = "Торговый автомат";
 "Verlauf" = "История";
@@ -381,10 +365,6 @@
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest" = "Выбери, какие уведомления ты хочешь получать";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest. Wir fragen erst um Erlaubnis, wenn du einen Schalter umlegst." = "Выбери, какие уведомления ты хочешь получать. Мы запросим разрешение только тогда, когда ты включишь переключатель.";
 "Wähle dein Layout" = "Выбери макет";
-"Wähle die Nachrichtenquellen aus, die du sehen möchtest." = "Выбери источники новостей, которые хочешь видеть.";
-"Wähle die Ortstypen aus, die du sehen möchtest." = "Выбери типы мест, которые хочешь видеть.";
-"Wähle die Recyclingtypen aus, die du sehen möchtest." = "Выбери типы отходов, которые хочешь видеть.";
-"Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Выбери типы мероприятий, которые хочешь видеть.";
 "Wann sind die Schulferien?" = "Когда школьные каникулы?";
 "Was kann ich dir in Zürich zeigen?" = "Что я могу тебе показать в Цюрихе?";
 "Was steht heute an?" = "Что сегодня в планах?";
@@ -402,8 +382,6 @@
 "Wie warm ist der Zürichsee?" = "Какая температура воды в Цюрихском озере?";
 "Wie warm ist es gerade in Zürich?" = "Какая сейчас температура в Цюрихе?";
 "Willkommen bei CasaZurich" = "Добро пожаловать в CasaZurich";
-"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen." = "Мы используем твою геопозицию, чтобы показать тебе туалеты, парки и многое другое поблизости.";
-"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen. Das gilt auch für das Widget «Orte in der Nähe»." = "Мы используем твою геопозицию, чтобы показать тебе туалеты, парки и многое другое поблизости. Это касается и виджета «Места поблизости».";
 "Wir zeigen dir deine Abholtage." = "Мы покажем тебе твои дни вывоза.";
 "Wo finde ich jetzt einen kostenlosen Parkplatz?" = "Где мне сейчас найти бесплатную парковку?";
 "Wo gibt es Spielplätze in Zürich?" = "Где в Цюрихе есть детские площадки?";

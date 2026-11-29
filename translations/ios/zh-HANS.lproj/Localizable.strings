@@ -1,4 +1,3 @@
-"..." = "...";
 "%@ · bis %@" = "%@ · 至 %@";
 "%@ Einträge hier" = "此处有 %1$@ 个条目";
 "%@ frei" = "%@ 空位";
@@ -70,8 +69,6 @@
 "CasaZurich-Fanartikel kaufen" = "购买CasaZurich周边";
 "Chat löschen" = "删除对话";
 "Chat umbenennen" = "重命名对话";
-"Damit du Veranstaltungen in deinen Kalender eintragen kannst." = "以便你能将活动添加到日历中。";
-"Damit du Veranstaltungen in deinen Kalender eintragen kannst. Deine Termine sehen wir nicht." = "以便你能将活动添加到日历中。我们无法查看你的日程安排。";
 "Danke für dein Trinkgeld und deine Unterstützung für CasaZurich!" = "感谢你的小费和对 CasaZurich 的支持！";
 "Das Wichtigste von heute zum Hören oder Lesen." = "今天最重要的资讯，供你收听或阅读。";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "这将对CasaZurich的持续运营起到很大帮助！";
@@ -82,7 +79,6 @@
 "Datum" = "日期";
 "Dein Tag in Zürich auf einen Blick." = "你在苏黎世的一天，一目了然。";
 "Dein Überblick für heute" = "你的今日概览";
-"Deine Postleitzahl für den Recycling-Abholplan." = "你的回收清运计划邮政编码。";
 "Deine Startseite ist leer" = "你的首页是空的";
 "Denkt nach…" = "正在思考…";
 "Die lokalen Caches wurden geleert." = "本地缓存已清除。";
@@ -205,10 +201,6 @@
 "Kunst" = "艺术";
 "Kürzlich" = "最近";
 "Läuft von %@ bis %@" = "活动时间从 %@ 至 %@";
-"Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "设置小组件中显示的新闻来源。";
-"Lege fest, welche Ortstypen im Widget angezeigt werden." = "设置小组件中显示的地点类型。";
-"Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "设置小组件中显示的回收类型。";
-"Lege fest, welche Veranstaltungstypen im Widget angezeigt werden." = "设置小组件中显示的活动类型。";
 "Letzte 7 Tage" = "近7天";
 "Liegewiese" = "日光浴草坪";
 "Link kann nicht geöffnet werden." = "无法打开链接。";
@@ -235,8 +227,6 @@
 "Museum" = "博物馆";
 "Nachrichten" = "新闻";
 "Nachrichten suchen" = "搜索新闻";
-"Nachrichtenquelle" = "新闻来源";
-"Nachrichtenquellen" = "新闻来源";
 "Name" = "名称";
 "Nein" = "否";
 "Neu generieren" = "重新生成";
@@ -270,7 +260,6 @@
 "Orte suchen" = "搜索地点";
 "Orte und Veranstaltungen suchen" = "搜索地点和活动";
 "Ortstyp" = "地点类型";
-"Ortstypen" = "地点类型";
 "Papier" = "纸张";
 "Park" = "公园";
 "Parkplatz" = "停车";
@@ -288,8 +277,6 @@
 "Rechtliches" = "法律信息";
 "Recycling" = "回收";
 "Recycling-Termine" = "回收日期";
-"Recyclingtyp" = "回收类型";
-"Recyclingtypen" = "回收类型";
 "Region" = "区域";
 "Relevanz" = "相关性";
 "Restaurant" = "餐厅";
@@ -347,7 +334,6 @@
 "Trinkgeld für einen Kaffee" = "一杯咖啡的小费";
 "Trinkgeld geben" = "给小费";
 "Trinkgeld ist momentan nicht verfügbar" = "小费目前不可用";
-"Typ" = "类型";
 "Typ auswählen" = "选择类型";
 "Überprüfe bitte deine Verbindung und versuche es erneut." = "请检查你的网络连接，然后重试。";
 "Um dich herum" = "在你周围";
@@ -360,8 +346,6 @@
 "Veranstaltungen" = "活动";
 "Veranstaltungen können derzeit nicht geladen werden." = "目前无法加载活动。";
 "Veranstaltungen suchen" = "搜索活动";
-"Veranstaltungstyp" = "活动类型";
-"Veranstaltungstypen" = "活动类型";
 "Verfügbare Velos" = "可用自行车";
 "Verkaufsautomat" = "自动售货机";
 "Verlauf" = "历史记录";
@@ -381,10 +365,6 @@
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest" = "选择你希望接收哪些通知";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest. Wir fragen erst um Erlaubnis, wenn du einen Schalter umlegst." = "选择你想接收哪些通知。只有当你切换开关时，我们才会征得你的同意。";
 "Wähle dein Layout" = "选择你的布局";
-"Wähle die Nachrichtenquellen aus, die du sehen möchtest." = "选择你想查看的新闻来源。";
-"Wähle die Ortstypen aus, die du sehen möchtest." = "选择你想查看的地点类型。";
-"Wähle die Recyclingtypen aus, die du sehen möchtest." = "选择你想查看的回收类型。";
-"Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "选择你想查看的活动类型。";
 "Wann sind die Schulferien?" = "学校假期是什么时候？";
 "Was kann ich dir in Zürich zeigen?" = "在苏黎世我能带你看什么？";
 "Was steht heute an?" = "今天有什么安排？";
@@ -402,8 +382,6 @@
 "Wie warm ist der Zürichsee?" = "苏黎世湖的水温是多少？";
 "Wie warm ist es gerade in Zürich?" = "苏黎世现在的气温是多少？";
 "Willkommen bei CasaZurich" = "欢迎来到CasaZurich";
-"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen." = "我们使用你的位置，为你显示附近的厕所、公园等。";
-"Wir nutzen deinen Standort, um dir Toiletten, Parks und mehr in deiner Nähe zu zeigen. Das gilt auch für das Widget «Orte in der Nähe»." = "我们使用你的位置，为你显示附近的厕所、公园等。这也适用于“附近地点”小组件。";
 "Wir zeigen dir deine Abholtage." = "我们会为你显示你的清运日期。";
 "Wo finde ich jetzt einen kostenlosen Parkplatz?" = "我现在去哪里找免费停车位？";
 "Wo gibt es Spielplätze in Zürich?" = "苏黎世哪里有游乐场？";
