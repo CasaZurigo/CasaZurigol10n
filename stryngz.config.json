@@ -52,7 +52,10 @@
           "path": "./translations/appintents/{lang}.lproj/Localizable.strings"
         }
       ],
-      "include": ["../ios/CasaZurigo/**/*.swift"],
+      "include": [
+        "../ios/CasaZurigo/**/*.swift",
+        "../ios/CasaZurigo-*-Widget/**/*.swift"
+      ],
       "extractPattern": "(?<![\\w.])(?:LocalizedStringResource|IntentDescription|IntentDialog|Summary)\\(\\s*\"((?:[^\"\\\\\\n]|\\\\.)*)\"\\s*[,)]",
       "keyReplacements": [
         {
