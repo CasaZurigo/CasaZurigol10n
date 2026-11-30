@@ -20,7 +20,6 @@
 "Abbrechen" = "Cancelar";
 "Abholerinnerungen für deine ausgewählte Postleitzahl." = "Recordatorios de recogida para el código postal que hayas elegido.";
 "Abholplan für deine Postleitzahl." = "Horario de recogida para tu código postal.";
-"Abschnitte anordnen und umschalten" = "Organizar y alternar secciones";
 "Adresse" = "Dirección";
 "Aktiviere Benachrichtigungen in den Einstellungen, um sie hier zu verwalten." = "Activa las notificaciones en Ajustes para gestionarlas aquí.";
 "Aktiviere mindestens einen Abschnitt in den Einstellungen." = "Activa al menos una sección en Ajustes.";
@@ -238,7 +237,6 @@
 "Nicht erlaubt" = "No permitido";
 "Nicht gefunden" = "No encontrado";
 "Nicht jetzt" = "Ahora no";
-"Nicht verfügbar" = "No disponible";
 "Niedrig" = "Bajo";
 "Noch keine Chats" = "Aún no hay chats";
 "Normale Velos" = "Bicicletas normales";
@@ -361,6 +359,7 @@
 "vor %@ Stunden" = "hace %@ horas";
 "vor %@ Tag" = "hace %@ día";
 "vor %@ Tagen" = "hace %@ días";
+"Wähle aus, was du auf deiner Startseite sehen willst." = "Elige lo que quieres ver en tu Inicio.";
 "Wähle aus, was du hier sehen willst." = "Elige lo que quieres ver aquí.";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest" = "Elige qué notificaciones quieres recibir";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest. Wir fragen erst um Erlaubnis, wenn du einen Schalter umlegst." = "Elige qué notificaciones quieres recibir. Solo te pediremos permiso cuando actives un interruptor.";

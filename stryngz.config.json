@@ -366,25 +366,6 @@
         }
       },
       {
-        "term": "Abschnitt",
-        "note": "a section of the Home tab",
-        "translations": {
-          "en": "section",
-          "fr": "section",
-          "es": "sección",
-          "it": "sezione",
-          "pt-PT": "secção",
-          "pl": "sekcja",
-          "tr": "bölüm",
-          "ru": "раздел",
-          "uk": "розділ",
-          "he": "מקטע",
-          "ko": "섹션",
-          "zh-HANS": "板块",
-          "zh-HANT": "區塊"
-        }
-      },
-      {
         "term": "Abholung",
         "note": "waste and recycling collection, never parcel pickup",
         "translations": {

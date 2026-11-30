@@ -20,7 +20,6 @@
 "Abbrechen" = "Anuluj";
 "Abholerinnerungen für deine ausgewählte Postleitzahl." = "Przypomnienia o odbiorze dla wybranego przez ciebie kodu pocztowego.";
 "Abholplan für deine Postleitzahl." = "Harmonogram odbioru dla twojego kodu pocztowego.";
-"Abschnitte anordnen und umschalten" = "Uporządkuj i przełącz sekcje";
 "Adresse" = "Adres";
 "Aktiviere Benachrichtigungen in den Einstellungen, um sie hier zu verwalten." = "Włącz powiadomienia w Ustawieniach, żeby zarządzać nimi tutaj.";
 "Aktiviere mindestens einen Abschnitt in den Einstellungen." = "Włącz przynajmniej jedną sekcję w Ustawieniach.";
@@ -238,7 +237,6 @@
 "Nicht erlaubt" = "Niedozwolone";
 "Nicht gefunden" = "Nie znaleziono";
 "Nicht jetzt" = "Nie teraz";
-"Nicht verfügbar" = "Niedostępne";
 "Niedrig" = "Niski";
 "Noch keine Chats" = "Jeszcze nie ma czatów";
 "Normale Velos" = "Zwykłe rowery";
@@ -361,6 +359,7 @@
 "vor %@ Stunden" = "%@ godzin temu";
 "vor %@ Tag" = "%@ dzień temu";
 "vor %@ Tagen" = "%@ dni temu";
+"Wähle aus, was du auf deiner Startseite sehen willst." = "Wybierz, co chcesz widzieć na swojej Stronie głównej.";
 "Wähle aus, was du hier sehen willst." = "Wybierz, co chcesz tu zobaczyć.";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest" = "Wybierz, jakie powiadomienia chcesz otrzymywać";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest. Wir fragen erst um Erlaubnis, wenn du einen Schalter umlegst." = "Wybierz, jakie powiadomienia chcesz otrzymywać. Poprosimy o zgodę dopiero wtedy, gdy przestawisz przełącznik.";

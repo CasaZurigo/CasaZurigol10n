@@ -20,7 +20,6 @@
 "Abbrechen" = "Annulla";
 "Abholerinnerungen für deine ausgewählte Postleitzahl." = "Promemoria di raccolta per il codice postale che hai scelto.";
 "Abholplan für deine Postleitzahl." = "Calendario di raccolta per il tuo codice postale.";
-"Abschnitte anordnen und umschalten" = "Organizza e alterna le sezioni";
 "Adresse" = "Indirizzo";
 "Aktiviere Benachrichtigungen in den Einstellungen, um sie hier zu verwalten." = "Attiva le notifiche nelle Impostazioni per gestirle qui.";
 "Aktiviere mindestens einen Abschnitt in den Einstellungen." = "Attiva almeno una sezione nelle Impostazioni.";
@@ -238,7 +237,6 @@
 "Nicht erlaubt" = "Non consentito";
 "Nicht gefunden" = "Non trovato";
 "Nicht jetzt" = "Non adesso";
-"Nicht verfügbar" = "Non disponibile";
 "Niedrig" = "Basso";
 "Noch keine Chats" = "Ancora nessuna chat";
 "Normale Velos" = "Biciclette normali";
@@ -361,6 +359,7 @@
 "vor %@ Stunden" = "%@ ore fa";
 "vor %@ Tag" = "%@ giorno fa";
 "vor %@ Tagen" = "%@ giorni fa";
+"Wähle aus, was du auf deiner Startseite sehen willst." = "Scegli cosa vuoi vedere nella tua Home.";
 "Wähle aus, was du hier sehen willst." = "Scegli cosa vuoi vedere qui.";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest" = "Scegli quali notifiche vuoi ricevere";
 "Wähle aus, welche Benachrichtigungen du erhalten möchtest. Wir fragen erst um Erlaubnis, wenn du einen Schalter umlegst." = "Scegli quali notifiche vuoi ricevere. Ti chiederemo il permesso solo quando attiverai un interruttore.";
