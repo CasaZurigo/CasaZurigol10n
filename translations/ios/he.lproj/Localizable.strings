@@ -1,4 +1,3 @@
-"«%@» nicht in %@ gelistet" = "«%@» לא מופיע ב-%@";
 "%@ · alle %@ Karten" = "%@ · כל %@ הכרטיסים";
 "%@ · bis %@" = "%@ · עד %@";
 "%@ bis %@ Grad" = "%@ עד %@ מעלות";
@@ -191,8 +190,6 @@
 "Kehricht" = "פסולת";
 "Kehricht · Abfuhr" = "אשפה · פינוי";
 "Kein Ort in der Nähe gefunden" = "לא נמצא מקום בסביבה";
-"Kein Treffer für «%@» unter Erlaubt." = "לא נמצאו תוצאות עבור «%@» תחת \"מותר\".";
-"Kein Treffer für «%@» unter Nicht erlaubt." = "לא נמצאו תוצאות עבור «%@» תחת \"אסור\".";
 "Kein Zugriff auf den Standort gewährt" = "לא הוענקה גישה למיקום";
 "Keine Abschnitte aktiviert" = "אין מקטעים מופעלים";
 "Keine Anlagendaten verfügbar" = "אין נתוני מתקן זמינים";
