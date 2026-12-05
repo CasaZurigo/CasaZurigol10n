@@ -99,7 +99,8 @@
     }
   ],
   "refiner": {
-    "model": "google/gemini-3.8-flash"
+    "model": "google/gemini-3.8-flash",
+    "batchSize": 10
   },
   "context": {
     "description": "CasaZurigo, a city guide app for Zürich (iOS and Android).",
