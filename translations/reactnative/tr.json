@@ -1,4 +1,5 @@
 {
+  "«%@» nicht in %@ gelistet": "“%@”, %@ kategorisinde listelenmemiş",
   "%@ · alle %@ Karten": "%@ · %@ kartın tümü",
   "%@ · bis %@": "%@ · %@'ya kadar",
   "%@ bis %@ Grad": "%@ ila %@ derece",
@@ -191,6 +192,8 @@
   "Kehricht": "Atık",
   "Kehricht · Abfuhr": "Atık · toplama",
   "Kein Ort in der Nähe gefunden": "Yakında hiçbir yer bulunamadı",
+  "Kein Treffer für «%@» unter Erlaubt.": "“%@” için “İzin verilir” altında sonuç bulunamadı.",
+  "Kein Treffer für «%@» unter Nicht erlaubt.": "“%@” için “İzin verilmez” altında sonuç bulunamadı.",
   "Kein Zugriff auf den Standort gewährt": "Konuma erişim izni verilmedi",
   "Keine Abschnitte aktiviert": "Etkinleştirilmiş bölüm yok",
   "Keine Anlagendaten verfügbar": "Tesis verileri mevcut değil",
