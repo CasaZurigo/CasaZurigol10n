@@ -1,3 +1,4 @@
+"«%@» nicht in %@ gelistet" = "“%@”未在 %@ 中列出";
 "%@ · alle %@ Karten" = "%@ · 全部 %@ 张卡片";
 "%@ · bis %@" = "%@ · 至 %@";
 "%@ bis %@ Grad" = "%@ 至 %@ 度";
@@ -11,6 +12,7 @@
 "%@ Min. hören" = "收听 %@ 分钟";
 "%@ mm Regen" = "%@ 毫米降雨";
 "%@ Orte hier" = "此处有 %1$@ 个地点";
+"%@ Treffer" = "%@ 条搜索结果";
 "%@ übrig" = "剩余 %@";
 "%@ Velos" = "%@ 辆自行车";
 "%@ Veranstaltungen hier" = "此处有 %1$@ 场活动";
@@ -22,6 +24,7 @@
 "🎟️ Trinkgeld für ein Kinoticket" = "🎟️ 电影票的小费";
 "🚃 Trinkgeld für ein ZVV-Ticket" = "🚃 一张ZVV车票的小费";
 "1 frei" = "1 个空位";
+"1 Treffer" = "1 条搜索结果";
 "1 Velo" = "1 辆自行车";
 "7-Tage-Schnitt" = "7天平均值";
 "Abbrechen" = "取消";
@@ -62,6 +65,7 @@
 "Bewerte CasaZurich im Store" = "在应用商店为 CasaZurich 评分";
 "Bewertung abgeben" = "发表评价";
 "Bio" = "有机";
+"Bio · Abfuhr" = "有机垃圾 · 清运";
 "bis %@" = "至 %@";
 "Bis %@" = "至 %@";
 "Bitte aktiviere den Kalenderzugriff in den Einstellungen deines Geräts." = "请在你设备的设置中启用日历访问权限。";
@@ -116,6 +120,8 @@
 "Erinnerungen sind an" = "提醒已开启";
 "Erlaube Benachrichtigungen in den Einstellungen, damit wir dich erinnern können." = "在设置中允许通知，以便我们能提醒你。";
 "Erlaubt" = "允许";
+"Erlaubt (%@)" = "允许 (%@)";
+"Erlaubt bei %@" = "可在 %@ 投放";
 "Erneut versuchen" = "重试";
 "Es ist ein Fehler aufgetreten. Bitte versuche es erneut." = "发生错误。请重试。";
 "Eurokey" = "Eurokey";
@@ -164,6 +170,7 @@
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "我想借此机会感谢你使用我的应用！\n你正尝试通过这封邮件报告错误。请在这行下方描述你的问题：";
 "Ich möchte folgende Funktion vorschlagen:" = "我想建议以下功能：";
 "im Vergleich zu gestern" = "较昨日";
+"In %@ Tagen" = "还有 %@ 天";
 "In den Android-Einstellungen ändern" = "在 Android 设置中更改";
 "In Karten öffnen" = "在地图中打开";
 "Informiert bleiben" = "随时掌握最新信息";
@@ -178,10 +185,14 @@
 "Karte %@ von %@" = "第 %@ 张卡片，共 %@ 张";
 "Karten" = "地图";
 "Karton" = "纸板";
+"Karton · Abfuhr" = "纸箱 · 清运";
 "Kauf fehlgeschlagen" = "购买失败";
 "Kauf nicht erlaubt" = "无法购买";
 "Kehricht" = "废弃物";
+"Kehricht · Abfuhr" = "垃圾 · 清运";
 "Kein Ort in der Nähe gefunden" = "未在附近找到任何地点";
+"Kein Treffer für «%@» unter Erlaubt." = "在“允许”下未找到“%@”的搜索结果。";
+"Kein Treffer für «%@» unter Nicht erlaubt." = "在“不允许”下未找到“%@”的搜索结果。";
 "Kein Zugriff auf den Standort gewährt" = "未授予位置访问权限";
 "Keine Abschnitte aktiviert" = "未启用任何板块";
 "Keine Anlagendaten verfügbar" = "无可用设备数据";
@@ -199,6 +210,7 @@
 "Kiosk" = "报刊亭";
 "Klein aber fein!" = "小巧可爱！";
 "Kleines Trinkgeld" = "小额小费";
+"Kommt drauf an" = "视情况而定";
 "Konfiguriere deinen Interessensbereich" = "配置你的感兴趣区域";
 "Konzert" = "音乐会";
 "Koordinaten" = "坐标";
@@ -238,6 +250,7 @@
 "Mittel" = "中";
 "Mobile Toilette" = "移动厕所";
 "Mobiles Recycling" = "移动回收";
+"Mobiles Recycling · Standort" = "移动回收 · 位置";
 "Morgen" = "明天";
 "Morgen früh" = "明天早上";
 "Museum" = "博物馆";
@@ -255,6 +268,8 @@
 "Neueste Veranstaltungen" = "最新活动";
 "Neueste zuerst" = "最新优先";
 "Nicht erlaubt" = "不允许";
+"Nicht erlaubt (%@)" = "不允许 (%@)";
+"Nicht erlaubt bei %@" = "不可在 %@ 投放";
 "Nicht gefunden" = "未找到";
 "Nicht jetzt" = "暂不";
 "Niedrig" = "低";
@@ -282,6 +297,7 @@
 "Orte und Veranstaltungen suchen" = "搜索地点和活动";
 "Ortstyp" = "地点类型";
 "Papier" = "纸张";
+"Papier · Abfuhr" = "纸张 · 清运";
 "Park" = "公园";
 "Parkplatz" = "停车";
 "Parks, Toiletten, Brunnen und mehr." = "公园、厕所、喷泉等。";
@@ -290,6 +306,8 @@
 "Pause" = "暂停";
 "Pissoir" = "小便池";
 "Plane einen entspannten Nachmittag" = "计划一个悠闲的下午";
+"PLZ %@" = "邮政编码 %@";
+"PLZ %@ · Zürich" = "邮政编码 %@ · 苏黎世";
 "Postleitzahl" = "邮政编码";
 "Postleitzahl wählen" = "选择邮政编码";
 "Postleitzahlen" = "邮政编码";
@@ -299,6 +317,7 @@
 "Rechtliches" = "法律信息";
 "Recycling" = "回收";
 "Recycling-Termine" = "回收日期";
+"Regeln" = "规则";
 "Region" = "区域";
 "Relevanz" = "相关性";
 "Restaurant" = "餐厅";
@@ -338,9 +357,11 @@
 "Startseite" = "首页";
 "Startseite anpassen" = "自定义首页";
 "Statistiken" = "统计";
+"Stichwort" = "关键词";
 "Stopp" = "停止";
 "Suche löschen" = "清除搜索";
 "Suchen" = "搜索";
+"Suchen in %@" = "在 %@ 中搜索";
 "Symbole von Material Symbols von Google. Lizenz: Apache 2.0." = "图标来自 Google 的 Material Symbols。许可协议：Apache 2.0。";
 "Systemsprache in den Einstellungen ändern" = "在“设置”中更改系统语言";
 "Teilen" = "分享";

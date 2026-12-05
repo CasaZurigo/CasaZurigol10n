@@ -1,3 +1,4 @@
+"«%@» nicht in %@ gelistet" = "„%@” nie figuruje na liście %@";
 "%@ · alle %@ Karten" = "%@ · wszystkie %@ karty";
 "%@ · bis %@" = "%@ · do %@";
 "%@ bis %@ Grad" = "%@ do %@ stopni";
@@ -11,6 +12,7 @@
 "%@ Min. hören" = "%@ min słuchania";
 "%@ mm Regen" = "%@ mm deszczu";
 "%@ Orte hier" = "%@ miejsc tutaj";
+"%@ Treffer" = "%@ wyników";
 "%@ übrig" = "%@ pozostało";
 "%@ Velos" = "%@ rowery";
 "%@ Veranstaltungen hier" = "%@ wydarzeń tutaj";
@@ -22,6 +24,7 @@
 "🎟️ Trinkgeld für ein Kinoticket" = "🎟️ Napiwek na bilet do kina";
 "🚃 Trinkgeld für ein ZVV-Ticket" = "🚃 Napiwek na bilet ZVV";
 "1 frei" = "1 wolne";
+"1 Treffer" = "1 wynik";
 "1 Velo" = "1 rower";
 "7-Tage-Schnitt" = "Średnia z 7 dni";
 "Abbrechen" = "Anuluj";
@@ -62,6 +65,7 @@
 "Bewerte CasaZurich im Store" = "Oceń CasaZurich w sklepie";
 "Bewertung abgeben" = "Dodaj recenzję";
 "Bio" = "Organiczny";
+"Bio · Abfuhr" = "Bio · Odbiór";
 "bis %@" = "do %@";
 "Bis %@" = "Do %@";
 "Bitte aktiviere den Kalenderzugriff in den Einstellungen deines Geräts." = "Włącz dostęp do kalendarza w Ustawieniach swojego urządzenia.";
@@ -116,6 +120,8 @@
 "Erinnerungen sind an" = "Przypomnienia są włączone";
 "Erlaube Benachrichtigungen in den Einstellungen, damit wir dich erinnern können." = "Zezwól na powiadomienia w Ustawieniach, abyśmy mogli ci przypomnieć.";
 "Erlaubt" = "Dozwolone";
+"Erlaubt (%@)" = "Dozwolone (%@)";
+"Erlaubt bei %@" = "Dozwolone w %@";
 "Erneut versuchen" = "Spróbuj ponownie";
 "Es ist ein Fehler aufgetreten. Bitte versuche es erneut." = "Wystąpił błąd. Spróbuj jeszcze raz.";
 "Eurokey" = "Eurokey";
@@ -164,6 +170,7 @@
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "Chciałbym skorzystać z okazji, żeby podziękować ci za korzystanie z mojej aplikacji!\nTym e-mailem próbujesz zgłosić błąd. Opisz swój problem poniżej tej linii:";
 "Ich möchte folgende Funktion vorschlagen:" = "Chciałbym zaproponować następującą funkcję:";
 "im Vergleich zu gestern" = "w porównaniu z wczoraj";
+"In %@ Tagen" = "Za %@ dni";
 "In den Android-Einstellungen ändern" = "Zmień w Ustawieniach Androida";
 "In Karten öffnen" = "Otwórz w Mapach";
 "Informiert bleiben" = "Bądź na bieżąco";
@@ -178,10 +185,14 @@
 "Karte %@ von %@" = "Karta %@ z %@";
 "Karten" = "Mapy";
 "Karton" = "Karton";
+"Karton · Abfuhr" = "Karton · Odbiór";
 "Kauf fehlgeschlagen" = "Zakup się nie powiódł";
 "Kauf nicht erlaubt" = "Zakup niedozwolony";
 "Kehricht" = "Odpady";
+"Kehricht · Abfuhr" = "Odpady · Odbiór";
 "Kein Ort in der Nähe gefunden" = "Nie znaleziono żadnego miejsca w pobliżu";
+"Kein Treffer für «%@» unter Erlaubt." = "Brak wyników dla „%@” w sekcji „Dozwolone”.";
+"Kein Treffer für «%@» unter Nicht erlaubt." = "Brak wyników dla „%@” w sekcji „Niedozwolone”.";
 "Kein Zugriff auf den Standort gewährt" = "Nie przyznano dostępu do lokalizacji";
 "Keine Abschnitte aktiviert" = "Brak aktywnych sekcji";
 "Keine Anlagendaten verfügbar" = "Brak danych dotyczących instalacji";
@@ -199,6 +210,7 @@
 "Kiosk" = "Kiosk";
 "Klein aber fein!" = "Mały, ale uroczy!";
 "Kleines Trinkgeld" = "Mały napiwek";
+"Kommt drauf an" = "To zależy";
 "Konfiguriere deinen Interessensbereich" = "Skonfiguruj swój obszar zainteresowań";
 "Konzert" = "Koncert";
 "Koordinaten" = "Współrzędne";
@@ -238,6 +250,7 @@
 "Mittel" = "Średni";
 "Mobile Toilette" = "Toaleta przenośna";
 "Mobiles Recycling" = "Mobilny recykling";
+"Mobiles Recycling · Standort" = "Mobilny recykling · Lokalizacja";
 "Morgen" = "Jutro";
 "Morgen früh" = "Jutro rano";
 "Museum" = "Muzeum";
@@ -255,6 +268,8 @@
 "Neueste Veranstaltungen" = "Najnowsze wydarzenia";
 "Neueste zuerst" = "Najpierw najnowsze";
 "Nicht erlaubt" = "Niedozwolone";
+"Nicht erlaubt (%@)" = "Niedozwolone (%@)";
+"Nicht erlaubt bei %@" = "Niedozwolone w %@";
 "Nicht gefunden" = "Nie znaleziono";
 "Nicht jetzt" = "Nie teraz";
 "Niedrig" = "Niski";
@@ -282,6 +297,7 @@
 "Orte und Veranstaltungen suchen" = "Szukaj miejsc i wydarzeń";
 "Ortstyp" = "Typ miejsca";
 "Papier" = "Papier";
+"Papier · Abfuhr" = "Papier · Odbiór";
 "Park" = "Park";
 "Parkplatz" = "Parking";
 "Parks, Toiletten, Brunnen und mehr." = "Parki, toalety, fontanny i nie tylko.";
@@ -290,6 +306,8 @@
 "Pause" = "Pauza";
 "Pissoir" = "Pisuar";
 "Plane einen entspannten Nachmittag" = "Zaplanuj spokojne popołudnie";
+"PLZ %@" = "Kod pocztowy %@";
+"PLZ %@ · Zürich" = "Kod pocztowy %@ · Zurych";
 "Postleitzahl" = "Kod pocztowy";
 "Postleitzahl wählen" = "Wybierz kod pocztowy";
 "Postleitzahlen" = "Kody pocztowe";
@@ -299,6 +317,7 @@
 "Rechtliches" = "Informacje prawne";
 "Recycling" = "Recykling";
 "Recycling-Termine" = "Terminy recyklingu";
+"Regeln" = "Zasady";
 "Region" = "Region";
 "Relevanz" = "Trafność";
 "Restaurant" = "Restauracja";
@@ -338,9 +357,11 @@
 "Startseite" = "Strona główna";
 "Startseite anpassen" = "Dostosuj Stronę główną";
 "Statistiken" = "Statystyki";
+"Stichwort" = "Słowo kluczowe";
 "Stopp" = "Stop";
 "Suche löschen" = "Wyczyść wyszukiwanie";
 "Suchen" = "Szukaj";
+"Suchen in %@" = "Szukaj w %@";
 "Symbole von Material Symbols von Google. Lizenz: Apache 2.0." = "Ikony z Material Symbols od Google. Licencja: Apache 2.0.";
 "Systemsprache in den Einstellungen ändern" = "Zmień język systemu w Ustawieniach";
 "Teilen" = "Udostępnij";
