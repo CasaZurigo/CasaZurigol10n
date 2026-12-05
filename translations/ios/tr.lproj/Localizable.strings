@@ -1,3 +1,4 @@
+"«%@» nicht in %@ gelistet" = "«%@» %@ içinde listelenmemiş";
 "%@ · alle %@ Karten" = "%@ · %@ kartın tümü";
 "%@ · bis %@" = "%@ · %@'ya kadar";
 "%@ bis %@ Grad" = "%@ ila %@ derece";
@@ -11,6 +12,7 @@
 "%@ Min. hören" = "%@ dakika dinle";
 "%@ mm Regen" = "%@ mm yağmur";
 "%@ Orte hier" = "%@ yer burada";
+"%@ Treffer" = "%@ sonuç";
 "%@ übrig" = "%@ kaldı";
 "%@ Velos" = "%@ bisiklet";
 "%@ Veranstaltungen hier" = "%@ etkinlik burada";
@@ -22,6 +24,7 @@
 "🎟️ Trinkgeld für ein Kinoticket" = "🎟️ Sinema bileti için bahşiş";
 "🚃 Trinkgeld für ein ZVV-Ticket" = "🚃 ZVV bileti için bahşiş";
 "1 frei" = "1 boş";
+"1 Treffer" = "1 sonuç";
 "1 Velo" = "1 bisiklet";
 "7-Tage-Schnitt" = "7 günlük ortalama";
 "Abbrechen" = "İptal et";
@@ -62,6 +65,7 @@
 "Bewerte CasaZurich im Store" = "Store’da CasaZurich’i değerlendir";
 "Bewertung abgeben" = "Değerlendirme yap";
 "Bio" = "Organik";
+"Bio · Abfuhr" = "Organik · toplama";
 "bis %@" = "bitiş %@";
 "Bis %@" = "%@'a kadar";
 "Bitte aktiviere den Kalenderzugriff in den Einstellungen deines Geräts." = "Lütfen cihazının Ayarlar'ında takvim erişimini etkinleştir.";
@@ -116,6 +120,8 @@
 "Erinnerungen sind an" = "Hatırlatıcılar açık";
 "Erlaube Benachrichtigungen in den Einstellungen, damit wir dich erinnern können." = "Ayarlar'da bildirimlere izin ver, böylece sana hatırlatabiliriz.";
 "Erlaubt" = "İzin verilir";
+"Erlaubt (%@)" = "İzin verilir (%@)";
+"Erlaubt bei %@" = "%@ için izin verilir";
 "Erneut versuchen" = "Tekrar dene";
 "Es ist ein Fehler aufgetreten. Bitte versuche es erneut." = "Bir hata oluştu. Lütfen tekrar dene.";
 "Eurokey" = "Eurokey";
@@ -164,6 +170,7 @@
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "Bu fırsatı değerlendirerek uygulamamı kullandığın için sana teşekkür etmek istiyorum!\nBu e-postayla bir hata bildirmeye çalışıyorsun. Lütfen sorununu bu satırın altına açıkla:";
 "Ich möchte folgende Funktion vorschlagen:" = "Aşağıdaki özelliği önermek istiyorum:";
 "im Vergleich zu gestern" = "düne kıyasla";
+"In %@ Tagen" = "%@ gün sonra";
 "In den Android-Einstellungen ändern" = "Android Ayarları'nda değiştir";
 "In Karten öffnen" = "Haritalar'da aç";
 "Informiert bleiben" = "Gelişmelerden haberdar ol";
@@ -178,10 +185,14 @@
 "Karte %@ von %@" = "Kart %@ / %@";
 "Karten" = "Haritalar";
 "Karton" = "Karton";
+"Karton · Abfuhr" = "Karton · toplama";
 "Kauf fehlgeschlagen" = "Satın alma başarısız oldu";
 "Kauf nicht erlaubt" = "Satın alma yapılamaz";
 "Kehricht" = "Atık";
+"Kehricht · Abfuhr" = "Atık · toplama";
 "Kein Ort in der Nähe gefunden" = "Yakında hiçbir yer bulunamadı";
+"Kein Treffer für «%@» unter Erlaubt." = "«%@» için İzin verilir altında sonuç bulunamadı.";
+"Kein Treffer für «%@» unter Nicht erlaubt." = "«%@» için İzin verilmez altında sonuç bulunamadı.";
 "Kein Zugriff auf den Standort gewährt" = "Konuma erişim izni verilmedi";
 "Keine Abschnitte aktiviert" = "Etkinleştirilmiş bölüm yok";
 "Keine Anlagendaten verfügbar" = "Tesis verileri mevcut değil";
@@ -199,6 +210,7 @@
 "Kiosk" = "Büfe";
 "Klein aber fein!" = "Küçük ama şirin!";
 "Kleines Trinkgeld" = "Küçük bahşiş";
+"Kommt drauf an" = "Duruma göre değişir";
 "Konfiguriere deinen Interessensbereich" = "İlgi alanını yapılandır";
 "Konzert" = "Konser";
 "Koordinaten" = "Koordinatlar";
@@ -238,6 +250,7 @@
 "Mittel" = "Orta";
 "Mobile Toilette" = "Portatif tuvalet";
 "Mobiles Recycling" = "Mobil geri dönüşüm";
+"Mobiles Recycling · Standort" = "Mobil geri dönüşüm · konum";
 "Morgen" = "Yarın";
 "Morgen früh" = "Yarın sabah";
 "Museum" = "Müze";
@@ -255,6 +268,8 @@
 "Neueste Veranstaltungen" = "En son etkinlikler";
 "Neueste zuerst" = "Önce en yeni";
 "Nicht erlaubt" = "İzin verilmez";
+"Nicht erlaubt (%@)" = "İzin verilmez (%@)";
+"Nicht erlaubt bei %@" = "%@ için izin verilmez";
 "Nicht gefunden" = "Bulunamadı";
 "Nicht jetzt" = "Şimdi değil";
 "Niedrig" = "Düşük";
@@ -282,6 +297,7 @@
 "Orte und Veranstaltungen suchen" = "Yer ve etkinlik ara";
 "Ortstyp" = "Yer türü";
 "Papier" = "Kağıt";
+"Papier · Abfuhr" = "Kağıt · toplama";
 "Park" = "Park";
 "Parkplatz" = "Otopark";
 "Parks, Toiletten, Brunnen und mehr." = "Parklar, tuvaletler, çeşmeler ve daha fazlası.";
@@ -290,6 +306,8 @@
 "Pause" = "Duraklat";
 "Pissoir" = "Pisuvar";
 "Plane einen entspannten Nachmittag" = "Rahat bir öğleden sonra planla";
+"PLZ %@" = "Posta kodu %@";
+"PLZ %@ · Zürich" = "Posta kodu %@ · Zürih";
 "Postleitzahl" = "Posta kodu";
 "Postleitzahl wählen" = "Posta kodunu seç";
 "Postleitzahlen" = "Posta kodları";
@@ -299,6 +317,7 @@
 "Rechtliches" = "Yasal bilgiler";
 "Recycling" = "Geri dönüşüm";
 "Recycling-Termine" = "Geri dönüşüm tarihleri";
+"Regeln" = "Kurallar";
 "Region" = "Bölge";
 "Relevanz" = "Alaka";
 "Restaurant" = "Restoran";
@@ -338,9 +357,11 @@
 "Startseite" = "Ana sayfa";
 "Startseite anpassen" = "Ana sayfayı özelleştir";
 "Statistiken" = "İstatistikler";
+"Stichwort" = "Anahtar kelime";
 "Stopp" = "Durdur";
 "Suche löschen" = "Aramayı temizle";
 "Suchen" = "Ara";
+"Suchen in %@" = "%@ içinde ara";
 "Symbole von Material Symbols von Google. Lizenz: Apache 2.0." = "Google'ın Material Symbols simgeleri. Lisans: Apache 2.0.";
 "Systemsprache in den Einstellungen ändern" = "Ayarlar'da sistem dilini değiştir";
 "Teilen" = "Paylaş";
