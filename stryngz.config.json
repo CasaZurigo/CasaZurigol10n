@@ -1192,6 +1192,101 @@
           "zh-HANS": "空位",
           "zh-HANT": "空位"
         }
+      },
+      {
+        "term": "Bio",
+        "note": "organic waste recycling category (Biomüll), never biography or about",
+        "translations": {
+          "en": "organic",
+          "fr": "biologique",
+          "es": "orgánico",
+          "it": "biologico",
+          "pt-PT": "orgânico",
+          "pl": "organiczny",
+          "tr": "organik",
+          "ru": "органика",
+          "uk": "органіка",
+          "he": "אורגני",
+          "ko": "유기성 폐기물",
+          "zh-HANS": "有机",
+          "zh-HANT": "有機"
+        }
+      },
+      {
+        "term": "Kehricht",
+        "note": "household waste recycling category (Hauskehricht)",
+        "translations": {
+          "en": "household waste",
+          "fr": "déchets",
+          "es": "residuos",
+          "it": "rifiuti",
+          "pt-PT": "resíduos",
+          "pl": "odpady",
+          "tr": "atık",
+          "ru": "отходы",
+          "uk": "відходи",
+          "he": "פסולת",
+          "ko": "폐기물",
+          "zh-HANS": "废弃物",
+          "zh-HANT": "廢棄物"
+        }
+      },
+      {
+        "term": "Abfuhr",
+        "note": "curbside waste and recycling pickup (e.g. 'Bio · Abfuhr', 'Karton · Abfuhr'), matching Abholung",
+        "translations": {
+          "en": "collection",
+          "fr": "collecte",
+          "es": "recogida",
+          "it": "raccolta",
+          "pt-PT": "recolha",
+          "pl": "odbiór",
+          "tr": "toplama",
+          "ru": "вывоз",
+          "uk": "вивезення",
+          "he": "איסוף",
+          "ko": "수거",
+          "zh-HANS": "清运",
+          "zh-HANT": "清運"
+        }
+      },
+      {
+        "term": "Erlaubt",
+        "note": "items permitted in a recycling category or tab label (e.g. 'Erlaubt (%@)' -> 'Allowed (%@)', 'Erlaubt bei %@' -> 'Allowed in %@'), never the verb allows",
+        "translations": {
+          "en": "allowed",
+          "fr": "autorisé",
+          "es": "permitido",
+          "it": "consentito",
+          "pt-PT": "permitido",
+          "pl": "dozwolone",
+          "tr": "izin verilir",
+          "ru": "разрешено",
+          "uk": "дозволено",
+          "he": "מותר",
+          "ko": "허용됨",
+          "zh-HANS": "允许",
+          "zh-HANT": "允許"
+        }
+      },
+      {
+        "term": "PLZ",
+        "note": "zip code prefix before a postal number (e.g. 'PLZ %@', 'PLZ %@ · Zürich')",
+        "translations": {
+          "en": "ZIP",
+          "fr": "code postal",
+          "es": "código postal",
+          "it": "NPA",
+          "pt-PT": "código postal",
+          "pl": "kod pocztowy",
+          "tr": "posta kodu",
+          "ru": "почтовый индекс",
+          "uk": "поштовий індекс",
+          "he": "מיקוד",
+          "ko": "우편번호",
+          "zh-HANS": "邮政编码",
+          "zh-HANT": "郵遞區號"
+        }
       }
     ],
     "languageNotes": {
