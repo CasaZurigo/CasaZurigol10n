@@ -1,4 +1,4 @@
-"«%@» nicht in %@ gelistet" = "\"%@\" not listed in %@";
+"«%@» nicht in %@ gelistet" = "“%@” isn't listed in %@";
 "%@ · alle %@ Karten" = "%@ · all %@ cards";
 "%@ · bis %@" = "%@ · to %@";
 "%@ bis %@ Grad" = "%@ to %@ degrees";
@@ -191,7 +191,7 @@
 "Kehricht" = "Household waste";
 "Kehricht · Abfuhr" = "Household waste · collection";
 "Kein Ort in der Nähe gefunden" = "No places found nearby";
-"Kein Treffer für «%@» unter Erlaubt." = "No results for \"%@\" under Allowed.";
+"Kein Treffer für «%@» unter Erlaubt." = "No results for “%@” under Allowed.";
 "Kein Treffer für «%@» unter Nicht erlaubt." = "No results for “%@” under Not allowed.";
 "Kein Zugriff auf den Standort gewährt" = "Location access not granted";
 "Keine Abschnitte aktiviert" = "No sections enabled";
