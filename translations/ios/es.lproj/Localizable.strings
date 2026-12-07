@@ -5,11 +5,13 @@
 "%@ Einträge hier" = "%@ entradas aquí";
 "%@ frei" = "%@ libres";
 "%@ Gesamt" = "%@ Total";
+"%@ Grad" = "%@ grados";
 "%@ gratis" = "%@ gratis";
 "%@ im Vergleich zu gestern" = "%@ en comparación con ayer";
 "%@ Karten lesen" = "Leer %@ tarjetas";
 "%@ kostenlos" = "%@ gratis";
 "%@ Min. hören" = "Escuchar %@ min.";
+"%@ mm" = "%@ mm";
 "%@ mm Regen" = "%@ mm de lluvia";
 "%@ Orte hier" = "%@ lugares aquí";
 "%@ Treffer" = "%@ resultados";
@@ -57,6 +59,7 @@
 "Barrierefrei" = "Accesible";
 "Baustellen" = "Obras";
 "Beachvolleyball" = "Voleibol de playa";
+"Bedeckt" = "Cubierto";
 "Beitragsverlauf anzeigen" = "Mostrar el historial de publicaciones";
 "Belegung" = "Ocupación";
 "Benachrichtigungen blockiert" = "Notificaciones bloqueadas";
@@ -64,6 +67,7 @@
 "Beschreibung" = "Descripción";
 "Bewerte CasaZurich im Store" = "Valora CasaZurich en la tienda";
 "Bewertung abgeben" = "Dejar una valoración";
+"Bewölkt" = "Nublado";
 "Bio" = "Orgánico";
 "Bio · Abfuhr" = "Orgánico · recogida";
 "bis %@" = "hasta %@";
@@ -87,6 +91,7 @@
 "Das Wichtigste von heute zum Hören oder Lesen." = "Lo más importante de hoy para escuchar o leer.";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "¡Esto va a ser de gran ayuda para que CasaZurich siga adelante!";
 "Daten von data.stadt-zuerich.ch" = "Datos de data.stadt-zuerich.ch";
+"Daten von MeteoSchweiz" = "Datos de MeteoSwiss";
 "Datenquellen" = "Fuentes de datos";
 "Datenschutz" = "Privacidad";
 "Datenschutzerklärung" = "Política de privacidad";
@@ -148,6 +153,7 @@
 "Gesamt" = "Total";
 "Geschäftsbedingungen von CasaZurich einsehen" = "Consultar las condiciones generales de CasaZurich";
 "Geselligkeit" = "Convivencia";
+"Gewitter" = "Tormenta";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "Introduce un código postal para activar las notificaciones sobre reciclaje.";
 "Glas" = "Vidrio";
 "Grenzwert" = "Valor límite";
@@ -158,6 +164,7 @@
 "Guten Tag" = "Buenas tardes";
 "Hallo, ich bin Luca Archidiacono, ein Entwickler mit Leidenschaft für Apps. CasaZurich ist eines meiner Lieblingsprojekte. Wenn dir die App gefällt, würde mir ein kleines Trinkgeld viel bedeuten. Damit kann ich den Betrieb am Laufen halten und neue Funktionen finanzieren. Danke!" = "Hola, soy Luca Archidiacono, un desarrollador apasionado por las apps. CasaZurich es uno de mis proyectos favoritos. Si te gusta la app, una pequeña propina significaría mucho para mí. Así podré mantenerla en marcha y financiar nuevas funciones. ¡Gracias!";
 "Heute" = "Hoy";
+"Heute · %@" = "Hoy · %@";
 "Heute · Zürich" = "Hoy · Zúrich";
 "Heute Abend" = "Esta noche";
 "Heute Abend · Zürich" = "Esta noche · Zúrich";
@@ -165,6 +172,7 @@
 "Hilf mit, CasaZurich für alle kostenlos zu halten." = "Ayúdanos a que CasaZurich siga siendo gratis para todos.";
 "Hmmm... hier sieht es leer aus" = "Mmm... esto parece vacío";
 "Hoch" = "Alto";
+"Hohe Bewölkung" = "Nubes altas";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees" = "Me encanta el sabor de un café especial";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees ❤️" = "Me encanta el sabor de un café especial ❤️";
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "¡Quiero aprovechar la oportunidad para darte las gracias por usar mi app!\nCon este correo intentas informar de un error. Por favor, describe tu problema debajo de esta línea:";
@@ -179,6 +187,7 @@
 "Ja" = "Sí";
 "Jetzt" = "Ahora";
 "Jetzt · %@" = "Ahora · %@";
+"Jetzt · %@ Zürich" = "Ahora · %@ Zúrich";
 "Jetzt aktualisieren" = "Actualizar ahora";
 "Kalenderzugriff" = "Acceso al calendario";
 "Karte" = "Mapa";
@@ -204,10 +213,12 @@
 "Keine Recyclingtermine verfügbar" = "No hay fechas de recogida disponibles";
 "Keine Standortberechtigung" = "Sin permiso de ubicación";
 "Keine Veranstaltungen verfügbar" = "No hay eventos disponibles";
+"Keine Wetterdaten verfügbar" = "No hay datos meteorológicos disponibles";
 "Keine Zusammenfassung verfügbar" = "No hay resumen disponible";
 "KI" = "IA";
 "KI kann Fehler machen. Prüfe wichtige Angaben." = "La IA puede cometer errores. Comprueba la información importante.";
 "Kiosk" = "Quiosco";
+"Klar" = "Despejado";
 "Klein aber fein!" = "¡Pequeño pero lindo!";
 "Kleines Trinkgeld" = "Propina pequeña";
 "Kommt drauf an" = "Depende";
@@ -228,6 +239,7 @@
 "Kunst" = "Arte";
 "Kürzlich" = "Recientemente";
 "Läuft von %@ bis %@" = "Va del %@ al %@";
+"Leicht bewölkt" = "Ligeramente nublado";
 "Letzte 7 Tage" = "Últimos 7 días";
 "Liegewiese" = "Zona para tomar el sol";
 "Link kann nicht geöffnet werden." = "No se puede abrir el enlace.";
@@ -242,6 +254,7 @@
 "Max" = "Máx";
 "Max: %@°C" = "Máx.: %@ °C";
 "Meinem Standort folgen" = "Seguir mi ubicación";
+"Meist klar" = "Mayormente despejado";
 "Metall" = "Metal";
 "Min" = "Mín";
 "Min: %@°C" = "Mín.: %@°C";
@@ -259,6 +272,7 @@
 "Nächste" = "Siguiente";
 "Nächste Karte" = "Siguiente tarjeta";
 "Name" = "Nombre";
+"Nebel" = "Niebla";
 "Nein" = "No";
 "Neu" = "Nuevo";
 "Neu generieren" = "Volver a generar";
@@ -318,6 +332,8 @@
 "Recycling" = "Reciclaje";
 "Recycling-Termine" = "Fechas de reciclaje";
 "Regeln" = "Normas";
+"Regen" = "Lluvia";
+"Regenschauer" = "Chubascos";
 "Region" = "Región";
 "Relevanz" = "Relevancia";
 "Restaurant" = "Restaurante";
@@ -331,6 +347,9 @@
 "Schadstoffe · Letzte 7 Tage" = "Contaminantes · Últimos 7 días";
 "Schlage eine neue Funktion vor" = "Propón una nueva función";
 "Schliessen" = "Cerrar";
+"Schneefall" = "Nevada";
+"Schneeregen" = "Aguanieve";
+"Schneeschauer" = "Chubascos de nieve";
 "Schreib uns eine Nachricht" = "Escríbenos un mensaje";
 "Schwimmbad" = "Piscina";
 "Sehr hoch" = "Muy alto";
@@ -339,6 +358,7 @@
 "Sitzbank" = "Banco";
 "So recycelst du" = "Así reciclas";
 "Sonne oder Regen?" = "¿Sol o lluvia?";
+"Sonnig" = "Soleado";
 "Sortieren nach" = "Ordenar por";
 "Späteste zuerst" = "Más lejanos primero";
 "Speichern" = "Guardar";
@@ -353,6 +373,8 @@
 "Standortdetails konnten nicht geladen werden." = "No se han podido cargar los detalles de la ubicación.";
 "Standortzugriff" = "Acceso a la ubicación";
 "Standortzugriff gewähren" = "Conceder acceso a la ubicación";
+"Stark bewölkt" = "Muy nublado";
+"Starker Regen" = "Lluvia intensa";
 "Startdatum" = "Fecha de inicio";
 "Startseite" = "Inicio";
 "Startseite anpassen" = "Personalizar Inicio";
@@ -409,6 +431,7 @@
 "vor %@ Tag" = "hace %@ día";
 "vor %@ Tagen" = "hace %@ días";
 "Vorherige Karte" = "Tarjeta anterior";
+"Vorhersage" = "Previsión";
 "Vorübergehend geschlossen" = "Cerrado temporalmente";
 "Wähle aus, was du auf deiner Startseite sehen willst." = "Elige lo que quieres ver en tu Inicio.";
 "Wähle aus, was du hier sehen willst." = "Elige lo que quieres ver aquí.";

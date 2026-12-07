@@ -5,11 +5,13 @@
 "%@ Einträge hier" = "%@ записей здесь";
 "%@ frei" = "%@ свободно";
 "%@ Gesamt" = "%@ Всего";
+"%@ Grad" = "%@ градусов";
 "%@ gratis" = "%@ бесплатно";
 "%@ im Vergleich zu gestern" = "%@ по сравнению со вчерашним днём";
 "%@ Karten lesen" = "Читать %@ карт";
 "%@ kostenlos" = "%@ бесплатно";
 "%@ Min. hören" = "%@ мин. прослушивания";
+"%@ mm" = "%@ мм";
 "%@ mm Regen" = "%@ мм осадков";
 "%@ Orte hier" = "%@ мест здесь";
 "%@ Treffer" = "%@ результатов";
@@ -57,6 +59,7 @@
 "Barrierefrei" = "Доступный";
 "Baustellen" = "Стройки";
 "Beachvolleyball" = "Пляжный волейбол";
+"Bedeckt" = "Пасмурно";
 "Beitragsverlauf anzeigen" = "Показать историю публикаций";
 "Belegung" = "Занятость";
 "Benachrichtigungen blockiert" = "Уведомления заблокированы";
@@ -64,6 +67,7 @@
 "Beschreibung" = "Описание";
 "Bewerte CasaZurich im Store" = "Оцени CasaZurich в магазине";
 "Bewertung abgeben" = "Оставить отзыв";
+"Bewölkt" = "Облачно";
 "Bio" = "Органический";
 "Bio · Abfuhr" = "Органика · Вывоз";
 "bis %@" = "до %@";
@@ -87,6 +91,7 @@
 "Das Wichtigste von heute zum Hören oder Lesen." = "Самое важное за сегодня — слушай или читай.";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "Это очень поможет CasaZurich продолжать работать!";
 "Daten von data.stadt-zuerich.ch" = "Данные с сайта data.stadt-zuerich.ch";
+"Daten von MeteoSchweiz" = "Данные MeteoSwiss";
 "Datenquellen" = "Источники данных";
 "Datenschutz" = "Конфиденциальность";
 "Datenschutzerklärung" = "Политика конфиденциальности";
@@ -148,6 +153,7 @@
 "Gesamt" = "Итого";
 "Geschäftsbedingungen von CasaZurich einsehen" = "Ознакомиться с условиями использования CasaZurich";
 "Geselligkeit" = "Общение";
+"Gewitter" = "Гроза";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "Введи почтовый индекс, чтобы включить уведомления о переработке отходов.";
 "Glas" = "Стекло";
 "Grenzwert" = "Предельное значение";
@@ -158,6 +164,7 @@
 "Guten Tag" = "Добрый день";
 "Hallo, ich bin Luca Archidiacono, ein Entwickler mit Leidenschaft für Apps. CasaZurich ist eines meiner Lieblingsprojekte. Wenn dir die App gefällt, würde mir ein kleines Trinkgeld viel bedeuten. Damit kann ich den Betrieb am Laufen halten und neue Funktionen finanzieren. Danke!" = "Привет, я Лука Арчидиаконо, разработчик, увлеченный созданием приложений. CasaZurich — один из моих любимых проектов. Если тебе нравится приложение, небольшие чаевые значили бы для меня очень много. Это поможет мне поддерживать работу и финансировать новые функции. Спасибо!";
 "Heute" = "Сегодня";
+"Heute · %@" = "Сегодня · %@";
 "Heute · Zürich" = "Сегодня · Цюрих";
 "Heute Abend" = "Сегодня вечером";
 "Heute Abend · Zürich" = "Сегодня вечером · Цюрих";
@@ -165,6 +172,7 @@
 "Hilf mit, CasaZurich für alle kostenlos zu halten." = "Помоги сохранить CasaZurich бесплатным для всех.";
 "Hmmm... hier sieht es leer aus" = "Хм... тут как-то пусто";
 "Hoch" = "Высокий";
+"Hohe Bewölkung" = "Высокая облачность";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees" = "Я обожаю вкус необычного кофе";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees ❤️" = "Я обожаю вкус необычного кофе ❤️";
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "Хочу воспользоваться случаем, чтобы поблагодарить тебя за то, что пользуешься моим приложением!\nС помощью этого письма ты пытаешься сообщить об ошибке. Пожалуйста, опиши свою проблему ниже этой строки:";
@@ -179,6 +187,7 @@
 "Ja" = "Да";
 "Jetzt" = "Сейчас";
 "Jetzt · %@" = "Сейчас · %@";
+"Jetzt · %@ Zürich" = "Сейчас · %@ Цюрих";
 "Jetzt aktualisieren" = "Обновить сейчас";
 "Kalenderzugriff" = "Доступ к календарю";
 "Karte" = "Карта";
@@ -204,10 +213,12 @@
 "Keine Recyclingtermine verfügbar" = "Нет доступных дат вывоза";
 "Keine Standortberechtigung" = "Нет разрешения на доступ к геопозиции";
 "Keine Veranstaltungen verfügbar" = "Нет доступных мероприятий";
+"Keine Wetterdaten verfügbar" = "Нет данных о погоде";
 "Keine Zusammenfassung verfügbar" = "Обзор недоступен";
 "KI" = "ИИ";
 "KI kann Fehler machen. Prüfe wichtige Angaben." = "Искусственный интеллект может совершать ошибки. Проверяй важную информацию.";
 "Kiosk" = "Киоск";
+"Klar" = "Ясно";
 "Klein aber fein!" = "Маленький, но милый!";
 "Kleines Trinkgeld" = "Небольшие чаевые";
 "Kommt drauf an" = "Зависит от ситуации";
@@ -228,6 +239,7 @@
 "Kunst" = "Искусство";
 "Kürzlich" = "Недавно";
 "Läuft von %@ bis %@" = "Проходит с %@ по %@";
+"Leicht bewölkt" = "Малооблачно";
 "Letzte 7 Tage" = "Последние 7 дней";
 "Liegewiese" = "Лужайка для загара";
 "Link kann nicht geöffnet werden." = "Не удается открыть ссылку.";
@@ -242,6 +254,7 @@
 "Max" = "Макс";
 "Max: %@°C" = "Макс.: %@°C";
 "Meinem Standort folgen" = "Отслеживать мою геопозицию";
+"Meist klar" = "Преимущественно ясно";
 "Metall" = "Металл";
 "Min" = "Мин";
 "Min: %@°C" = "Мин.: %@°C";
@@ -259,6 +272,7 @@
 "Nächste" = "Следующий";
 "Nächste Karte" = "Следующая карта";
 "Name" = "Имя";
+"Nebel" = "Туман";
 "Nein" = "Нет";
 "Neu" = "Новое";
 "Neu generieren" = "Сгенерировать заново";
@@ -318,6 +332,8 @@
 "Recycling" = "Переработка";
 "Recycling-Termine" = "Даты сбора вторсырья";
 "Regeln" = "Правила";
+"Regen" = "Дождь";
+"Regenschauer" = "Кратковременный дождь";
 "Region" = "Регион";
 "Relevanz" = "Актуальность";
 "Restaurant" = "Ресторан";
@@ -331,6 +347,9 @@
 "Schadstoffe · Letzte 7 Tage" = "Загрязняющие вещества · Последние 7 дней";
 "Schlage eine neue Funktion vor" = "Предложи новую функцию";
 "Schliessen" = "Закрыть";
+"Schneefall" = "Снегопад";
+"Schneeregen" = "Снег с дождём";
+"Schneeschauer" = "Кратковременный снег";
 "Schreib uns eine Nachricht" = "Напиши нам сообщение";
 "Schwimmbad" = "Бассейн";
 "Sehr hoch" = "Очень высокий";
@@ -339,6 +358,7 @@
 "Sitzbank" = "Скамейка";
 "So recycelst du" = "Как правильно сортировать мусор";
 "Sonne oder Regen?" = "Солнце или дождь?";
+"Sonnig" = "Солнечно";
 "Sortieren nach" = "Сортировать по";
 "Späteste zuerst" = "Сначала поздние";
 "Speichern" = "Сохранить";
@@ -353,6 +373,8 @@
 "Standortdetails konnten nicht geladen werden." = "Не удалось загрузить сведения о геопозиции.";
 "Standortzugriff" = "Доступ к геопозиции";
 "Standortzugriff gewähren" = "Разрешить доступ к геопозиции";
+"Stark bewölkt" = "Сильная облачность";
+"Starker Regen" = "Сильный дождь";
 "Startdatum" = "Дата начала";
 "Startseite" = "Главная";
 "Startseite anpassen" = "Настроить Главную";
@@ -409,6 +431,7 @@
 "vor %@ Tag" = "%@ день назад";
 "vor %@ Tagen" = "%@ дней назад";
 "Vorherige Karte" = "Предыдущая карта";
+"Vorhersage" = "Прогноз";
 "Vorübergehend geschlossen" = "Временно закрыто";
 "Wähle aus, was du auf deiner Startseite sehen willst." = "Выбери, что хочешь видеть на Главной.";
 "Wähle aus, was du hier sehen willst." = "Выбери, что хочешь здесь видеть.";

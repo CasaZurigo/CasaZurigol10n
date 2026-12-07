@@ -5,11 +5,13 @@
 "%@ Einträge hier" = "%@ פריטים כאן";
 "%@ frei" = "%@ פנויים";
 "%@ Gesamt" = "%@ סה\"כ";
+"%@ Grad" = "%@ מעלות";
 "%@ gratis" = "%@ בחינם";
 "%@ im Vergleich zu gestern" = "%@ בהשוואה לאתמול";
 "%@ Karten lesen" = "לקרוא %@ כרטיסים";
 "%@ kostenlos" = "%@ בחינם";
 "%@ Min. hören" = "%@ דקות האזנה";
+"%@ mm" = "%@ מ״מ";
 "%@ mm Regen" = "%@ מ\"מ גשם";
 "%@ Orte hier" = "%@ מקומות כאן";
 "%@ Treffer" = "%@ תוצאות";
@@ -57,6 +59,7 @@
 "Barrierefrei" = "נגיש";
 "Baustellen" = "אתרי בנייה";
 "Beachvolleyball" = "כדורעף חופים";
+"Bedeckt" = "מעונן לחלוטין";
 "Beitragsverlauf anzeigen" = "להציג את היסטוריית ההודעות";
 "Belegung" = "תפוסה";
 "Benachrichtigungen blockiert" = "התראות חסומות";
@@ -64,6 +67,7 @@
 "Beschreibung" = "תיאור";
 "Bewerte CasaZurich im Store" = "דרג את CasaZurich בחנות";
 "Bewertung abgeben" = "להשאיר ביקורת";
+"Bewölkt" = "מעונן";
 "Bio" = "אורגני";
 "Bio · Abfuhr" = "אורגני · פינוי";
 "bis %@" = "עד %@";
@@ -87,6 +91,7 @@
 "Das Wichtigste von heute zum Hören oder Lesen." = "הדברים החשובים ביותר מהיום – להאזנה או לקריאה.";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "זה יתרום המון להמשך הפעילות של CasaZurich!";
 "Daten von data.stadt-zuerich.ch" = "נתונים מאתר data.stadt-zuerich.ch";
+"Daten von MeteoSchweiz" = "נתונים מ-MeteoSwiss";
 "Datenquellen" = "מקורות נתונים";
 "Datenschutz" = "פרטיות";
 "Datenschutzerklärung" = "הצהרת פרטיות";
@@ -148,6 +153,7 @@
 "Gesamt" = "סה\"כ";
 "Geschäftsbedingungen von CasaZurich einsehen" = "לעיון בתנאי השימוש של CasaZurich";
 "Geselligkeit" = "חברותיות";
+"Gewitter" = "סופת רעמים";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "הזן מיקוד כדי להפעיל התראות בנושא מיחזור.";
 "Glas" = "זכוכית";
 "Grenzwert" = "ערך סף";
@@ -158,6 +164,7 @@
 "Guten Tag" = "צהריים טובים";
 "Hallo, ich bin Luca Archidiacono, ein Entwickler mit Leidenschaft für Apps. CasaZurich ist eines meiner Lieblingsprojekte. Wenn dir die App gefällt, würde mir ein kleines Trinkgeld viel bedeuten. Damit kann ich den Betrieb am Laufen halten und neue Funktionen finanzieren. Danke!" = "שלום, אני לוקה ארכידיאקנו, מפתח עם תשוקה לאפליקציות. CasaZurich הוא אחד הפרויקטים האהובים עליי. אם האפליקציה מוצאת חן בעיניך, טיפ קטן יהיה משמעותי מאוד עבורי. כך אוכל להמשיך להפעיל את האפליקציה ולממן תכונות חדשות. תודה!";
 "Heute" = "היום";
+"Heute · %@" = "היום · %@";
 "Heute · Zürich" = "היום · ציריך";
 "Heute Abend" = "הערב";
 "Heute Abend · Zürich" = "הערב · ציריך";
@@ -165,6 +172,7 @@
 "Hilf mit, CasaZurich für alle kostenlos zu halten." = "עזור לשמור על CasaZurich בחינם לכולם.";
 "Hmmm... hier sieht es leer aus" = "המממ... נראה ריק כאן";
 "Hoch" = "גבוה";
+"Hohe Bewölkung" = "עננות גבוהה";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees" = "אין כמו הטעם של קפה מיוחד";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees ❤️" = "אין כמו הטעם של קפה מיוחד ❤️";
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "ברצוני לנצל את ההזדמנות כדי להודות לך על השימוש באפליקציה שלי!\nבאמצעות הודעת דוא\"ל זו אתה מנסה לדווח על תקלה. אנא תאר את הבעיה שלך מתחת לשורה זו:";
@@ -179,6 +187,7 @@
 "Ja" = "כן";
 "Jetzt" = "עכשיו";
 "Jetzt · %@" = "עכשיו · %@";
+"Jetzt · %@ Zürich" = "עכשיו · %@ ציריך";
 "Jetzt aktualisieren" = "לעדכן עכשיו";
 "Kalenderzugriff" = "גישה ליומן";
 "Karte" = "מפה";
@@ -204,10 +213,12 @@
 "Keine Recyclingtermine verfügbar" = "אין מועדי איסוף זמינים";
 "Keine Standortberechtigung" = "אין הרשאת מיקום";
 "Keine Veranstaltungen verfügbar" = "אין אירועים זמינים";
+"Keine Wetterdaten verfügbar" = "אין נתוני מזג אוויר זמינים";
 "Keine Zusammenfassung verfügbar" = "אין סיכום זמין";
 "KI" = "בינה מלאכותית";
 "KI kann Fehler machen. Prüfe wichtige Angaben." = "בינה מלאכותית יכולה לעשות טעויות. בדוק מידע חשוב.";
 "Kiosk" = "קיוסק";
+"Klar" = "בהיר";
 "Klein aber fein!" = "קטן אבל חמוד!";
 "Kleines Trinkgeld" = "טיפ קטן";
 "Kommt drauf an" = "תלוי";
@@ -228,6 +239,7 @@
 "Kunst" = "אמנות";
 "Kürzlich" = "לאחרונה";
 "Läuft von %@ bis %@" = "מתקיים בין %@ ל-%@";
+"Leicht bewölkt" = "מעונן חלקית";
 "Letzte 7 Tage" = "7 הימים האחרונים";
 "Liegewiese" = "מדשאת שיזוף";
 "Link kann nicht geöffnet werden." = "לא ניתן לפתוח את הקישור.";
@@ -242,6 +254,7 @@
 "Max" = "מקסימום";
 "Max: %@°C" = "מקס: %@°C";
 "Meinem Standort folgen" = "לעקוב אחר המיקום שלי";
+"Meist klar" = "בהיר ברובו";
 "Metall" = "מתכת";
 "Min" = "מינימום";
 "Min: %@°C" = "מינימום: %@°C";
@@ -259,6 +272,7 @@
 "Nächste" = "הבא";
 "Nächste Karte" = "הכרטיס הבא";
 "Name" = "שם";
+"Nebel" = "ערפל";
 "Nein" = "לא";
 "Neu" = "חדש";
 "Neu generieren" = "ליצור מחדש";
@@ -318,6 +332,8 @@
 "Recycling" = "מיחזור";
 "Recycling-Termine" = "תאריכי מיחזור";
 "Regeln" = "כללים";
+"Regen" = "גשם";
+"Regenschauer" = "ממטרים";
 "Region" = "אזור";
 "Relevanz" = "רלוונטיות";
 "Restaurant" = "מסעדה";
@@ -331,6 +347,9 @@
 "Schadstoffe · Letzte 7 Tage" = "חומרים מזהמים · 7 הימים האחרונים";
 "Schlage eine neue Funktion vor" = "הצע פונקציה חדשה";
 "Schliessen" = "לסגור";
+"Schneefall" = "שלג";
+"Schneeregen" = "גשם מעורב בשלג";
+"Schneeschauer" = "ממטרי שלג";
 "Schreib uns eine Nachricht" = "כתוב לנו הודעה";
 "Schwimmbad" = "בריכת שחייה";
 "Sehr hoch" = "גבוה מאוד";
@@ -339,6 +358,7 @@
 "Sitzbank" = "ספסל";
 "So recycelst du" = "כך תמחזר";
 "Sonne oder Regen?" = "שמש או גשם?";
+"Sonnig" = "שמשי";
 "Sortieren nach" = "מיון לפי";
 "Späteste zuerst" = "הרחוקים תחילה";
 "Speichern" = "לשמור";
@@ -353,6 +373,8 @@
 "Standortdetails konnten nicht geladen werden." = "לא ניתן היה לטעון את פרטי המיקום.";
 "Standortzugriff" = "גישה למיקום";
 "Standortzugriff gewähren" = "לאפשר גישה למיקום";
+"Stark bewölkt" = "מעונן מאוד";
+"Starker Regen" = "גשם חזק";
 "Startdatum" = "תאריך התחלה";
 "Startseite" = "דף הבית";
 "Startseite anpassen" = "התאמה אישית של דף הבית";
@@ -409,6 +431,7 @@
 "vor %@ Tag" = "לפני %@ יום";
 "vor %@ Tagen" = "לפני %@ ימים";
 "Vorherige Karte" = "הכרטיס הקודם";
+"Vorhersage" = "תחזית";
 "Vorübergehend geschlossen" = "סגור זמנית";
 "Wähle aus, was du auf deiner Startseite sehen willst." = "בחר מה אתה רוצה לראות בדף הבית שלך.";
 "Wähle aus, was du hier sehen willst." = "בחר מה אתה רוצה לראות כאן.";

@@ -5,11 +5,13 @@
 "%@ Einträge hier" = "此处有 %1$@ 个条目";
 "%@ frei" = "%@ 空位";
 "%@ Gesamt" = "%@ 总计";
+"%@ Grad" = "%@ 度";
 "%@ gratis" = "%@ 免费";
 "%@ im Vergleich zu gestern" = "%@ 与昨天相比";
 "%@ Karten lesen" = "阅读 %@ 张卡片";
 "%@ kostenlos" = "%@ 免费";
 "%@ Min. hören" = "收听 %@ 分钟";
+"%@ mm" = "%@ mm";
 "%@ mm Regen" = "%@ 毫米降雨";
 "%@ Orte hier" = "此处有 %1$@ 个地点";
 "%@ Treffer" = "%@ 条搜索结果";
@@ -57,6 +59,7 @@
 "Barrierefrei" = "无障碍的";
 "Baustellen" = "工地";
 "Beachvolleyball" = "沙滩排球";
+"Bedeckt" = "阴";
 "Beitragsverlauf anzeigen" = "显示帖子历史";
 "Belegung" = "占用率";
 "Benachrichtigungen blockiert" = "已屏蔽通知";
@@ -64,6 +67,7 @@
 "Beschreibung" = "描述";
 "Bewerte CasaZurich im Store" = "在应用商店为 CasaZurich 评分";
 "Bewertung abgeben" = "发表评价";
+"Bewölkt" = "多云";
 "Bio" = "有机";
 "Bio · Abfuhr" = "有机垃圾 · 清运";
 "bis %@" = "至 %@";
@@ -87,6 +91,7 @@
 "Das Wichtigste von heute zum Hören oder Lesen." = "今天最重要的资讯，供你收听或阅读。";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "这将对CasaZurich的持续运营起到很大帮助！";
 "Daten von data.stadt-zuerich.ch" = "数据来自 data.stadt-zuerich.ch";
+"Daten von MeteoSchweiz" = "数据来自瑞士气象局";
 "Datenquellen" = "数据来源";
 "Datenschutz" = "隐私";
 "Datenschutzerklärung" = "隐私政策";
@@ -148,6 +153,7 @@
 "Gesamt" = "总计";
 "Geschäftsbedingungen von CasaZurich einsehen" = "查看CasaZurich服务条款";
 "Geselligkeit" = "社交";
+"Gewitter" = "雷雨";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "输入邮政编码，以启用回收通知。";
 "Glas" = "玻璃";
 "Grenzwert" = "阈值";
@@ -158,6 +164,7 @@
 "Guten Tag" = "下午好";
 "Hallo, ich bin Luca Archidiacono, ein Entwickler mit Leidenschaft für Apps. CasaZurich ist eines meiner Lieblingsprojekte. Wenn dir die App gefällt, würde mir ein kleines Trinkgeld viel bedeuten. Damit kann ich den Betrieb am Laufen halten und neue Funktionen finanzieren. Danke!" = "你好，我是 Luca Archidiacono，一位对应用充满热情的开发者。CasaZurich 是我最喜欢的项目之一。如果你喜欢这款应用，一点小费对我来说意义重大。这能帮助我维持运营，并为开发新功能提供资金。谢谢！";
 "Heute" = "今天";
+"Heute · %@" = "今天 · %@";
 "Heute · Zürich" = "今天 · 苏黎世";
 "Heute Abend" = "今晚";
 "Heute Abend · Zürich" = "今晚 · 苏黎世";
@@ -165,6 +172,7 @@
 "Hilf mit, CasaZurich für alle kostenlos zu halten." = "帮忙让CasaZurich对所有人保持免费。";
 "Hmmm... hier sieht es leer aus" = "嗯……这里看起来挺空荡的";
 "Hoch" = "高";
+"Hohe Bewölkung" = "高云";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees" = "我喜欢别具一格的咖啡味道";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees ❤️" = "我喜欢别具一格的咖啡味道 ❤️";
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "我想借此机会感谢你使用我的应用！\n你正尝试通过这封邮件报告错误。请在这行下方描述你的问题：";
@@ -179,6 +187,7 @@
 "Ja" = "是";
 "Jetzt" = "现在";
 "Jetzt · %@" = "现在 · %@";
+"Jetzt · %@ Zürich" = "现在 · %@ 苏黎世";
 "Jetzt aktualisieren" = "立即更新";
 "Kalenderzugriff" = "日历访问";
 "Karte" = "地图";
@@ -204,10 +213,12 @@
 "Keine Recyclingtermine verfügbar" = "没有可用的回收日期";
 "Keine Standortberechtigung" = "无位置权限";
 "Keine Veranstaltungen verfügbar" = "没有可用的活动";
+"Keine Wetterdaten verfügbar" = "暂无天气数据";
 "Keine Zusammenfassung verfügbar" = "无可用摘要";
 "KI" = "AI";
 "KI kann Fehler machen. Prüfe wichtige Angaben." = "人工智能可能会出错。请核实重要信息。";
 "Kiosk" = "报刊亭";
+"Klar" = "晴朗";
 "Klein aber fein!" = "小巧可爱！";
 "Kleines Trinkgeld" = "小额小费";
 "Kommt drauf an" = "视情况而定";
@@ -228,6 +239,7 @@
 "Kunst" = "艺术";
 "Kürzlich" = "最近";
 "Läuft von %@ bis %@" = "活动时间从 %@ 至 %@";
+"Leicht bewölkt" = "晴间多云";
 "Letzte 7 Tage" = "近7天";
 "Liegewiese" = "日光浴草坪";
 "Link kann nicht geöffnet werden." = "无法打开链接。";
@@ -242,6 +254,7 @@
 "Max" = "最高";
 "Max: %@°C" = "Max：%@°C";
 "Meinem Standort folgen" = "跟随我的位置";
+"Meist klar" = "大部晴朗";
 "Metall" = "金属";
 "Min" = "最低";
 "Min: %@°C" = "最低：%@°C";
@@ -259,6 +272,7 @@
 "Nächste" = "下次";
 "Nächste Karte" = "下一张卡片";
 "Name" = "名称";
+"Nebel" = "雾";
 "Nein" = "否";
 "Neu" = "新";
 "Neu generieren" = "重新生成";
@@ -318,6 +332,8 @@
 "Recycling" = "回收";
 "Recycling-Termine" = "回收日期";
 "Regeln" = "规则";
+"Regen" = "雨";
+"Regenschauer" = "阵雨";
 "Region" = "区域";
 "Relevanz" = "相关性";
 "Restaurant" = "餐厅";
@@ -331,6 +347,9 @@
 "Schadstoffe · Letzte 7 Tage" = "污染物 · 最近7天";
 "Schlage eine neue Funktion vor" = "建议新功能";
 "Schliessen" = "关闭";
+"Schneefall" = "降雪";
+"Schneeregen" = "雨夹雪";
+"Schneeschauer" = "阵雪";
 "Schreib uns eine Nachricht" = "给我们发条消息";
 "Schwimmbad" = "游泳池";
 "Sehr hoch" = "非常高";
@@ -339,6 +358,7 @@
 "Sitzbank" = "长凳";
 "So recycelst du" = "如何回收";
 "Sonne oder Regen?" = "晴天还是下雨？";
+"Sonnig" = "晴朗";
 "Sortieren nach" = "排序方式";
 "Späteste zuerst" = "最远优先";
 "Speichern" = "存储";
@@ -353,6 +373,8 @@
 "Standortdetails konnten nicht geladen werden." = "无法加载位置详情。";
 "Standortzugriff" = "位置访问";
 "Standortzugriff gewähren" = "授予位置访问权限";
+"Stark bewölkt" = "大部多云";
+"Starker Regen" = "大雨";
 "Startdatum" = "开始日期";
 "Startseite" = "首页";
 "Startseite anpassen" = "自定义首页";
@@ -409,6 +431,7 @@
 "vor %@ Tag" = "%@天前";
 "vor %@ Tagen" = "%@天前";
 "Vorherige Karte" = "上一张卡片";
+"Vorhersage" = "天气预报";
 "Vorübergehend geschlossen" = "暂时关闭";
 "Wähle aus, was du auf deiner Startseite sehen willst." = "选择你想在首页看到的内容。";
 "Wähle aus, was du hier sehen willst." = "选择你想在这里看到的内容。";

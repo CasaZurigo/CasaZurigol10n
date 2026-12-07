@@ -5,11 +5,13 @@
 "%@ Einträge hier" = "%@ entries here";
 "%@ frei" = "%@ free";
 "%@ Gesamt" = "%@ Total";
+"%@ Grad" = "%@ degrees";
 "%@ gratis" = "%@ free";
 "%@ im Vergleich zu gestern" = "%@ compared to yesterday";
 "%@ Karten lesen" = "Read %@ cards";
 "%@ kostenlos" = "%@ free";
 "%@ Min. hören" = "%@ min listen";
+"%@ mm" = "%@ mm";
 "%@ mm Regen" = "%@ mm of rain";
 "%@ Orte hier" = "%@ places here";
 "%@ Treffer" = "%@ results";
@@ -57,6 +59,7 @@
 "Barrierefrei" = "Accessible";
 "Baustellen" = "Construction sites";
 "Beachvolleyball" = "Beach volleyball";
+"Bedeckt" = "Overcast";
 "Beitragsverlauf anzeigen" = "Show post history";
 "Belegung" = "Occupancy";
 "Benachrichtigungen blockiert" = "Notifications blocked";
@@ -64,6 +67,7 @@
 "Beschreibung" = "Description";
 "Bewerte CasaZurich im Store" = "Rate CasaZurich in the store";
 "Bewertung abgeben" = "Submit a review";
+"Bewölkt" = "Cloudy";
 "Bio" = "Organic";
 "Bio · Abfuhr" = "Organic · collection";
 "bis %@" = "until %@";
@@ -87,6 +91,7 @@
 "Das Wichtigste von heute zum Hören oder Lesen." = "Today's top stories to listen to or read.";
 "Das wird viel dazu beitragen, dass CasaZurich weiterläuft!" = "That will go a long way toward keeping CasaZurich running!";
 "Daten von data.stadt-zuerich.ch" = "Data from data.stadt-zuerich.ch";
+"Daten von MeteoSchweiz" = "Data from MeteoSwiss";
 "Datenquellen" = "Data sources";
 "Datenschutz" = "Privacy";
 "Datenschutzerklärung" = "Privacy policy";
@@ -148,6 +153,7 @@
 "Gesamt" = "Total";
 "Geschäftsbedingungen von CasaZurich einsehen" = "View CasaZurich's terms and conditions";
 "Geselligkeit" = "Socializing";
+"Gewitter" = "Thunderstorms";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "Enter a zip code to enable recycling notifications.";
 "Glas" = "Glass";
 "Grenzwert" = "Threshold";
@@ -158,6 +164,7 @@
 "Guten Tag" = "Good afternoon";
 "Hallo, ich bin Luca Archidiacono, ein Entwickler mit Leidenschaft für Apps. CasaZurich ist eines meiner Lieblingsprojekte. Wenn dir die App gefällt, würde mir ein kleines Trinkgeld viel bedeuten. Damit kann ich den Betrieb am Laufen halten und neue Funktionen finanzieren. Danke!" = "Hi, I'm Luca Archidiacono, a developer with a passion for apps. CasaZurich is one of my favorite projects. If you like the app, a small tip would mean a lot to me. It helps me keep the app running and fund new features. Thanks!";
 "Heute" = "Today";
+"Heute · %@" = "Today · %@";
 "Heute · Zürich" = "Today · Zurich";
 "Heute Abend" = "Tonight";
 "Heute Abend · Zürich" = "Tonight · Zurich";
@@ -165,6 +172,7 @@
 "Hilf mit, CasaZurich für alle kostenlos zu halten." = "Help keep CasaZurich free for everyone.";
 "Hmmm... hier sieht es leer aus" = "Hmmm... it looks empty here";
 "Hoch" = "High";
+"Hohe Bewölkung" = "High clouds";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees" = "I love the taste of a fancy coffee";
 "Ich liebe den Geschmack eines ausgefallenen Kaffees ❤️" = "I love the taste of a unique coffee ❤️";
 "Ich möchte die Gelegenheit nutzen, dir für die Nutzung meiner App zu danken!\nMit dieser E-Mail versuchst du, einen Fehler zu melden. Bitte beschreibe dein Problem unterhalb dieser Zeile:" = "I'd like to take this opportunity to thank you for using my app!\nYou are trying to report a bug with this email. Please describe your problem below this line:";
@@ -179,6 +187,7 @@
 "Ja" = "Yes";
 "Jetzt" = "Now";
 "Jetzt · %@" = "Now · %@";
+"Jetzt · %@ Zürich" = "Now · %@ Zürich";
 "Jetzt aktualisieren" = "Update now";
 "Kalenderzugriff" = "Calendar access";
 "Karte" = "Map";
@@ -204,10 +213,12 @@
 "Keine Recyclingtermine verfügbar" = "No collection dates available";
 "Keine Standortberechtigung" = "No location permission";
 "Keine Veranstaltungen verfügbar" = "No events available";
+"Keine Wetterdaten verfügbar" = "No weather data available";
 "Keine Zusammenfassung verfügbar" = "No summary available";
 "KI" = "AI";
 "KI kann Fehler machen. Prüfe wichtige Angaben." = "AI can make mistakes. Check important information.";
 "Kiosk" = "Kiosk";
+"Klar" = "Clear";
 "Klein aber fein!" = "Small but cute!";
 "Kleines Trinkgeld" = "Small tip";
 "Kommt drauf an" = "It depends";
@@ -228,6 +239,7 @@
 "Kunst" = "Art";
 "Kürzlich" = "Recently";
 "Läuft von %@ bis %@" = "Runs from %@ to %@";
+"Leicht bewölkt" = "Partly cloudy";
 "Letzte 7 Tage" = "Last 7 days";
 "Liegewiese" = "Sunbathing area";
 "Link kann nicht geöffnet werden." = "The link cannot be opened.";
@@ -242,6 +254,7 @@
 "Max" = "Max";
 "Max: %@°C" = "Max: %@°C";
 "Meinem Standort folgen" = "Follow my location";
+"Meist klar" = "Mostly clear";
 "Metall" = "Metal";
 "Min" = "Min";
 "Min: %@°C" = "Min: %@°C";
@@ -259,6 +272,7 @@
 "Nächste" = "Next";
 "Nächste Karte" = "Next card";
 "Name" = "Name";
+"Nebel" = "Fog";
 "Nein" = "No";
 "Neu" = "New";
 "Neu generieren" = "Regenerate";
@@ -318,6 +332,8 @@
 "Recycling" = "Recycling";
 "Recycling-Termine" = "Recycling dates";
 "Regeln" = "Rules";
+"Regen" = "Rain";
+"Regenschauer" = "Rain showers";
 "Region" = "Region";
 "Relevanz" = "Relevance";
 "Restaurant" = "Restaurant";
@@ -331,6 +347,9 @@
 "Schadstoffe · Letzte 7 Tage" = "Pollutants · Last 7 Days";
 "Schlage eine neue Funktion vor" = "Suggest a new feature";
 "Schliessen" = "Close";
+"Schneefall" = "Snowfall";
+"Schneeregen" = "Sleet";
+"Schneeschauer" = "Snow showers";
 "Schreib uns eine Nachricht" = "Send us a message";
 "Schwimmbad" = "Swimming pool";
 "Sehr hoch" = "Very high";
@@ -339,6 +358,7 @@
 "Sitzbank" = "Bench";
 "So recycelst du" = "Here's how to recycle";
 "Sonne oder Regen?" = "Sun or rain?";
+"Sonnig" = "Sunny";
 "Sortieren nach" = "Sort by";
 "Späteste zuerst" = "Latest first";
 "Speichern" = "Save";
@@ -353,6 +373,8 @@
 "Standortdetails konnten nicht geladen werden." = "Location details could not be loaded.";
 "Standortzugriff" = "Location access";
 "Standortzugriff gewähren" = "Grant location access";
+"Stark bewölkt" = "Mostly cloudy";
+"Starker Regen" = "Heavy rain";
 "Startdatum" = "Start date";
 "Startseite" = "Home";
 "Startseite anpassen" = "Customize Home";
@@ -409,6 +431,7 @@
 "vor %@ Tag" = "%@ day ago";
 "vor %@ Tagen" = "%@ days ago";
 "Vorherige Karte" = "Previous card";
+"Vorhersage" = "Forecast";
 "Vorübergehend geschlossen" = "Temporarily closed";
 "Wähle aus, was du auf deiner Startseite sehen willst." = "Choose what you want to see on Home.";
 "Wähle aus, was du hier sehen willst." = "Choose what you want to see here.";
