@@ -1,18 +1,20 @@
 import { getLocales } from "expo-localization";
 
 import ar from "../../translations/reactnative/ar.json";
+import bs from "../../translations/reactnative/bs.json";
 import de from "../../translations/reactnative/de.json";
 import en from "../../translations/reactnative/en.json";
 import es from "../../translations/reactnative/es.json";
 import fr from "../../translations/reactnative/fr.json";
 import he from "../../translations/reactnative/he.json";
+import hr from "../../translations/reactnative/hr.json";
 import it from "../../translations/reactnative/it.json";
 import ko from "../../translations/reactnative/ko.json";
 import pl from "../../translations/reactnative/pl.json";
 import ptPT from "../../translations/reactnative/pt-PT.json";
 import ru from "../../translations/reactnative/ru.json";
-import sh from "../../translations/reactnative/sh.json";
 import sq from "../../translations/reactnative/sq.json";
+import sr from "../../translations/reactnative/sr.json";
 import tr_ from "../../translations/reactnative/tr.json";
 import uk from "../../translations/reactnative/uk.json";
 import zhHans from "../../translations/reactnative/zh-HANS.json";
@@ -29,18 +31,20 @@ const DEFAULT_LOCALE: SupportedLanguage = "en";
 
 const bundles: Record<SupportedLanguage, Record<string, string>> = {
   ar,
+  bs,
   de,
   en,
   es,
   fr,
   he,
+  hr,
   it,
   ko,
   pl,
   "pt-pt": ptPT,
   ru,
-  sh,
   sq,
+  sr,
   tr: tr_,
   uk,
   "zh-hans": zhHans,
@@ -60,9 +64,9 @@ function resolveLanguage(locale: string): SupportedLanguage {
   if (base === "pt") {
     return "pt-pt";
   }
-  if (base === "sr") {
-    // Only Latin-script Serbian gets Serbo-Croatian, matching iOS.
-    return lower.includes("latn") ? "sh" : DEFAULT_LOCALE;
+  if (base === "sr" && lower.includes("latn")) {
+    // The Serbian translation is Cyrillic, and iOS keeps it from Latin-script phones too.
+    return DEFAULT_LOCALE;
   }
   return SUPPORTED_LOCALES.some((locale) => locale.toLowerCase() === base)
     ? (base as SupportedLanguage)
