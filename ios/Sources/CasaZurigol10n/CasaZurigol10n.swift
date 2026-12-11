@@ -63,7 +63,19 @@ public enum SupportedLanguage: String, CaseIterable, Sendable {
 
     public static var current: SupportedLanguage {
         Bundle.casaZurigol10n.preferredLocalizations.first
-            .flatMap { SupportedLanguage(rawValue: $0.lowercased()) } ?? .en
+            .flatMap { SupportedLanguage(rawValue: $0.lowercased()) } ?? .de
+    }
+
+    public static var preferred: [SupportedLanguage] {
+        Locale.preferredLanguages.compactMap { language in
+            let localizations = Bundle.casaZurigol10n.localizations
+            let match = Bundle.preferredLocalizations(from: localizations, forPreferences: [language]).first
+            // Apple answers with a fallback when nothing matches, so a match must share the language.
+            guard let match, Locale.Language(identifier: match).languageCode == Locale.Language(identifier: language).languageCode else {
+                return nil
+            }
+            return SupportedLanguage(rawValue: match.lowercased())
+        }
     }
 
     public var name: String? {

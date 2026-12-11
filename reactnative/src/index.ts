@@ -27,7 +27,8 @@ export {
   type SupportedLanguage,
 } from "./languages";
 
-const DEFAULT_LOCALE: SupportedLanguage = "en";
+// The keys are German, so a phone with none of the app's languages reads German.
+const SOURCE_LANGUAGE: SupportedLanguage = "de";
 
 const bundles: Record<SupportedLanguage, Record<string, string>> = {
   ar,
@@ -51,9 +52,7 @@ const bundles: Record<SupportedLanguage, Record<string, string>> = {
   "zh-hant": zhHant,
 };
 
-const catalog: Record<string, Record<string, string>> = {};
-
-function resolveLanguage(locale: string): SupportedLanguage {
+function supportedLanguage(locale: string): SupportedLanguage | undefined {
   const lower = locale.toLowerCase();
   const [base] = lower.split(/[-_]/);
 
@@ -66,37 +65,25 @@ function resolveLanguage(locale: string): SupportedLanguage {
   }
   if (base === "sr" && lower.includes("latn")) {
     // The Serbian translation is Cyrillic, and iOS keeps it from Latin-script phones too.
-    return DEFAULT_LOCALE;
+    return undefined;
   }
   return SUPPORTED_LOCALES.some((locale) => locale.toLowerCase() === base)
     ? (base as SupportedLanguage)
-    : DEFAULT_LOCALE;
+    : undefined;
+}
+
+export function preferredLanguages(): SupportedLanguage[] {
+  return getLocales().flatMap(
+    ({ languageTag }) => supportedLanguage(languageTag) ?? [],
+  );
 }
 
 export function currentLanguage(): SupportedLanguage {
-  return resolveLanguage(getLocales()[0]?.languageTag ?? DEFAULT_LOCALE);
+  return preferredLanguages()[0] ?? SOURCE_LANGUAGE;
 }
-
-function registerTranslations(
-  locale: string,
-  localeEntries: Record<string, string>,
-) {
-  const lang = resolveLanguage(locale);
-  Object.entries(localeEntries).forEach(([sourceText, localizedText]) => {
-    if (!catalog[sourceText]) {
-      catalog[sourceText] = {};
-    }
-    catalog[sourceText][lang] = localizedText;
-  });
-}
-
-Object.entries(bundles).forEach(([locale, entries]) =>
-  registerTranslations(locale, entries),
-);
 
 function translate(key: string): string {
-  const lang = currentLanguage();
-  return catalog[key]?.[lang] ?? key;
+  return bundles[currentLanguage()][key] ?? key;
 }
 
 // Placeholders: %@ filled sequentially, %1$@/%2$@ by 1-indexed position.
