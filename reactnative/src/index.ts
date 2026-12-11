@@ -1,5 +1,6 @@
 import { getLocales } from "expo-localization";
 
+import ar from "../../translations/reactnative/ar.json";
 import de from "../../translations/reactnative/de.json";
 import en from "../../translations/reactnative/en.json";
 import es from "../../translations/reactnative/es.json";
@@ -10,6 +11,8 @@ import ko from "../../translations/reactnative/ko.json";
 import pl from "../../translations/reactnative/pl.json";
 import ptPT from "../../translations/reactnative/pt-PT.json";
 import ru from "../../translations/reactnative/ru.json";
+import sh from "../../translations/reactnative/sh.json";
+import sq from "../../translations/reactnative/sq.json";
 import tr_ from "../../translations/reactnative/tr.json";
 import uk from "../../translations/reactnative/uk.json";
 import zhHans from "../../translations/reactnative/zh-HANS.json";
@@ -25,6 +28,7 @@ export {
 const DEFAULT_LOCALE: SupportedLanguage = "en";
 
 const bundles: Record<SupportedLanguage, Record<string, string>> = {
+  ar,
   de,
   en,
   es,
@@ -35,6 +39,8 @@ const bundles: Record<SupportedLanguage, Record<string, string>> = {
   pl,
   "pt-pt": ptPT,
   ru,
+  sh,
+  sq,
   tr: tr_,
   uk,
   "zh-hans": zhHans,
@@ -53,6 +59,10 @@ function resolveLanguage(locale: string): SupportedLanguage {
   }
   if (base === "pt") {
     return "pt-pt";
+  }
+  if (base === "sr") {
+    // Only Latin-script Serbian gets Serbo-Croatian, matching iOS.
+    return lower.includes("latn") ? "sh" : DEFAULT_LOCALE;
   }
   return SUPPORTED_LOCALES.some((locale) => locale.toLowerCase() === base)
     ? (base as SupportedLanguage)

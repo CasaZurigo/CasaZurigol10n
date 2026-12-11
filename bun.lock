@@ -6,7 +6,7 @@
       "name": "casazurigol10n",
       "dependencies": {
         "dotenv-cli": "^11.0.0",
-        "stryngz": "^2.2.0",
+        "stryngz": "^2.2.1",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -149,7 +149,7 @@
 
     "strip-final-newline": ["strip-final-newline@3.0.0", "", {}, "sha512-dOESqjYr96iWYylGObzd39EuNTa5VJxyvVAEm5Jnh7KGo75V43Hk1odPQkNDyXNmUR6k+gEiDVXnjB8HJ3crXw=="],
 
-    "stryngz": ["stryngz@2.2.0", "", { "dependencies": { "commander": "^12.0.0", "consola": "^3.2.0", "glob": "14.0.4", "zod": "^4.6.7" }, "bin": { "stryngz": "dist/index.js" } }, "sha512-cypmRFH2a9hSKPLOKRlCc3IXCGVi3+B3A65wLla02ZGs0Y8Zf2GN6xJig1HBT5xfxuB1cxJANOhCMJwdW0R8SA=="],
+    "stryngz": ["stryngz@2.2.1", "", { "dependencies": { "commander": "^12.0.0", "consola": "^3.2.0", "glob": "14.0.4", "zod": "^4.6.7" }, "bin": { "stryngz": "dist/index.js" } }, "sha512-wzCCne3AnkoTB5xwyLl6LOrjFINpkOgxXyvi3WysLf3gWB41b/KQVTjLB3LkQZJejlLwi4JccogaVao1ZYT4Xw=="],
 
     "to-regex-range": ["to-regex-range@5.0.1", "", { "dependencies": { "is-number": "^7.0.0" } }, "sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ=="],
 

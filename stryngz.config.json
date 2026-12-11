@@ -13,7 +13,10 @@
     "ru",
     "uk",
     "ko",
-    "pl"
+    "pl",
+    "sq",
+    "sh",
+    "ar"
   ],
   "catalogs": [
     {
@@ -105,7 +108,7 @@
   "context": {
     "description": "CasaZurigo, a city guide app for Zürich (iOS and Android).",
     "tone": "Youthful, simple and informal, never polite or formal. Use short sentences and everyday words; avoid stiff, bureaucratic phrasing. Address the user in the familiar form, like du in German, never in the formal form, like Sie.",
-    "instructions": "The source language is Swiss Standard German (Schweizer Hochdeutsch). German is the source because it names things more specifically than English. The German source never uses ß. It always writes ss. It prefers Swiss terms over German-German ones. Match that local Swiss vocabulary in the target when a local equivalent exists. Action labels written as a German infinitive use the infinitive in fr, es, pt-PT, ru and uk and the imperative in it, pl and tr, and a German imperative stays an imperative in those languages; en, he, ko, zh-HANS and zh-HANT keep their usual UI form for buttons. A German infinitive ending in a question mark asks the user to confirm, so phrase it as a natural yes or no question, not as an action label. Use sentence case in every language: capitalize only the first word, proper nouns, app names, and words the language's grammar capitalizes. When the source starts lowercase, it continues other text, so start the translation lowercase too. Use the same trailing punctuation as the source. Use the target language's usual quotation marks, like “…” in English.",
+    "instructions": "The source language is Swiss Standard German (Schweizer Hochdeutsch). German is the source because it names things more specifically than English. The German source never uses ß. It always writes ss. It prefers Swiss terms over German-German ones. Match that local Swiss vocabulary in the target when a local equivalent exists. Action labels written as a German infinitive use the infinitive in fr, es, pt-PT, ru and uk and the imperative in it, pl, tr, sq and sh, and a German imperative stays an imperative in those languages; en, he, ar, ko, zh-HANS and zh-HANT keep their usual UI form for buttons. A German infinitive ending in a question mark asks the user to confirm, so phrase it as a natural yes or no question, not as an action label. Use sentence case in every language: capitalize only the first word, proper nouns, app names, and words the language's grammar capitalizes. When the source starts lowercase, it continues other text, so start the translation lowercase too. Use the same trailing punctuation as the source. Use the target language's usual quotation marks, like “…” in English.",
     "glossary": [
       {
         "term": "Züri",
@@ -123,7 +126,10 @@
           "he": "ציריך",
           "ko": "취리히",
           "zh-HANS": "苏黎世",
-          "zh-HANT": "蘇黎世"
+          "zh-HANT": "蘇黎世",
+          "sq": "Cyrih",
+          "sh": "Zürich",
+          "ar": "زيورخ"
         }
       },
       {
@@ -142,7 +148,10 @@
           "he": "ציריך",
           "ko": "취리히",
           "zh-HANS": "苏黎世",
-          "zh-HANT": "蘇黎世"
+          "zh-HANT": "蘇黎世",
+          "sq": "Cyrih",
+          "sh": "Zürich",
+          "ar": "زيورخ"
         }
       },
       {
@@ -161,7 +170,10 @@
           "he": "CasaZurich",
           "ko": "CasaZurich",
           "zh-HANS": "CasaZurich",
-          "zh-HANT": "CasaZurich"
+          "zh-HANT": "CasaZurich",
+          "sq": "CasaZurich",
+          "sh": "CasaZurich",
+          "ar": "CasaZurich"
         }
       },
       {
@@ -179,7 +191,10 @@
           "he": "מיקוד",
           "ko": "우편번호",
           "zh-HANS": "邮政编码",
-          "zh-HANT": "郵遞區號"
+          "zh-HANT": "郵遞區號",
+          "sq": "kod postar",
+          "sh": "poštanski broj",
+          "ar": "الرمز البريدي"
         }
       },
       {
@@ -198,7 +213,10 @@
           "he": "דף הבית",
           "ko": "홈",
           "zh-HANS": "首页",
-          "zh-HANT": "首頁"
+          "zh-HANT": "首頁",
+          "sq": "Kreu",
+          "sh": "Početna",
+          "ar": "الرئيسية"
         }
       },
       {
@@ -216,7 +234,10 @@
           "he": "אירוע",
           "ko": "행사",
           "zh-HANS": "活动",
-          "zh-HANT": "活動"
+          "zh-HANT": "活動",
+          "sq": "ngjarje",
+          "sh": "događaj",
+          "ar": "فعالية"
         }
       },
       {
@@ -234,7 +255,10 @@
           "he": "חדשות",
           "ko": "뉴스",
           "zh-HANS": "新闻",
-          "zh-HANT": "新聞"
+          "zh-HANT": "新聞",
+          "sq": "lajme",
+          "sh": "vijesti",
+          "ar": "أخبار"
         }
       },
       {
@@ -252,7 +276,10 @@
           "he": "התראה",
           "ko": "알림",
           "zh-HANS": "通知",
-          "zh-HANT": "通知"
+          "zh-HANT": "通知",
+          "sq": "njoftim",
+          "sh": "obavještenje",
+          "ar": "إشعار"
         }
       },
       {
@@ -271,7 +298,10 @@
           "he": "הגדרות",
           "ko": "설정",
           "zh-HANS": "设置",
-          "zh-HANT": "設定"
+          "zh-HANT": "設定",
+          "sq": "Cilësimet",
+          "sh": "Postavke",
+          "ar": "الإعدادات"
         }
       },
       {
@@ -290,7 +320,10 @@
           "he": "הגדרות Android",
           "ko": "Android 설정",
           "zh-HANS": "Android 设置",
-          "zh-HANT": "Android 設定"
+          "zh-HANT": "Android 設定",
+          "sq": "Cilësimet e Android",
+          "sh": "Postavke Androida",
+          "ar": "إعدادات Android"
         }
       },
       {
@@ -308,7 +341,10 @@
           "he": "סיכום",
           "ko": "요약",
           "zh-HANS": "摘要",
-          "zh-HANT": "摘要"
+          "zh-HANT": "摘要",
+          "sq": "përmbledhje",
+          "sh": "sažetak",
+          "ar": "ملخص"
         }
       },
       {
@@ -326,7 +362,10 @@
           "he": "טיפ",
           "ko": "팁",
           "zh-HANS": "小费",
-          "zh-HANT": "小費"
+          "zh-HANT": "小費",
+          "sq": "bakshish",
+          "sh": "napojnica",
+          "ar": "إكرامية"
         }
       },
       {
@@ -344,7 +383,10 @@
           "he": "אופניים",
           "ko": "자전거",
           "zh-HANS": "自行车",
-          "zh-HANT": "自行車"
+          "zh-HANT": "自行車",
+          "sq": "biçikletë",
+          "sh": "bicikl",
+          "ar": "دراجة"
         }
       },
       {
@@ -363,7 +405,10 @@
           "he": "מסך הבית",
           "ko": "홈 화면",
           "zh-HANS": "主屏幕",
-          "zh-HANT": "主畫面"
+          "zh-HANT": "主畫面",
+          "sq": "ekran bazë",
+          "sh": "početni ekran",
+          "ar": "الشاشة الرئيسية"
         }
       },
       {
@@ -382,7 +427,10 @@
           "he": "איסוף",
           "ko": "수거",
           "zh-HANS": "清运",
-          "zh-HANT": "清運"
+          "zh-HANT": "清運",
+          "sq": "grumbullim",
+          "sh": "odvoz",
+          "ar": "جمع"
         }
       },
       {
@@ -401,7 +449,10 @@
           "he": "מועד איסוף",
           "ko": "수거일",
           "zh-HANS": "回收日期",
-          "zh-HANT": "回收日期"
+          "zh-HANT": "回收日期",
+          "sq": "data e grumbullimit",
+          "sh": "datum odvoza",
+          "ar": "موعد الجمع"
         }
       },
       {
@@ -420,7 +471,10 @@
           "he": "שירותים",
           "ko": "화장실",
           "zh-HANS": "厕所",
-          "zh-HANT": "廁所"
+          "zh-HANT": "廁所",
+          "sq": "tualet",
+          "sh": "toalet",
+          "ar": "دورة مياه"
         }
       },
       {
@@ -439,7 +493,10 @@
           "he": "שירותי נכים",
           "ko": "장애인 화장실",
           "zh-HANS": "无障碍厕所",
-          "zh-HANT": "無障礙廁所"
+          "zh-HANT": "無障礙廁所",
+          "sq": "Tualet i aksesueshëm",
+          "sh": "Pristupačan toalet",
+          "ar": "دورة مياه لذوي الإعاقة"
         }
       },
       {
@@ -458,7 +515,10 @@
           "he": "Eurokey",
           "ko": "Eurokey",
           "zh-HANS": "Eurokey",
-          "zh-HANT": "Eurokey"
+          "zh-HANT": "Eurokey",
+          "sq": "Eurokey",
+          "sh": "Eurokey",
+          "ar": "Eurokey"
         }
       },
       {
@@ -477,7 +537,10 @@
           "he": "אתר בנייה",
           "ko": "공사 현장",
           "zh-HANS": "工地",
-          "zh-HANT": "工地"
+          "zh-HANT": "工地",
+          "sq": "kantier",
+          "sh": "gradilište",
+          "ar": "موقع بناء"
         }
       },
       {
@@ -495,7 +558,10 @@
           "he": "מרצ'נדייז",
           "ko": "굿즈",
           "zh-HANS": "周边",
-          "zh-HANT": "周邊"
+          "zh-HANT": "周邊",
+          "sq": "suvenire",
+          "sh": "suveniri",
+          "ar": "منتجات تذكارية"
         }
       },
       {
@@ -514,7 +580,10 @@
           "he": "להציג",
           "ko": "보기",
           "zh-HANS": "显示",
-          "zh-HANT": "顯示"
+          "zh-HANT": "顯示",
+          "sq": "shfaq",
+          "sh": "prikazati",
+          "ar": "عرض"
         }
       },
       {
@@ -533,7 +602,10 @@
           "he": "בסביבה",
           "ko": "주변",
           "zh-HANS": "附近",
-          "zh-HANT": "附近"
+          "zh-HANT": "附近",
+          "sq": "në afërsi",
+          "sh": "u blizini",
+          "ar": "بالقرب منك"
         }
       },
       {
@@ -552,7 +624,10 @@
           "he": "לרוקן את המטמון",
           "ko": "캐시 지우기",
           "zh-HANS": "清除缓存",
-          "zh-HANT": "清除快取"
+          "zh-HANT": "清除快取",
+          "sq": "pastro memorien e përkohshme",
+          "sh": "očistiti keš",
+          "ar": "مسح ذاكرة التخزين المؤقت"
         }
       },
       {
@@ -570,7 +645,10 @@
           "he": "שירות לקוחות",
           "ko": "고객 지원",
           "zh-HANS": "客户服务",
-          "zh-HANT": "客戶服務"
+          "zh-HANT": "客戶服務",
+          "sq": "shërbimi i klientit",
+          "sh": "korisnička podrška",
+          "ar": "خدمة العملاء"
         }
       },
       {
@@ -589,7 +667,10 @@
           "he": "צ'אט",
           "ko": "채팅",
           "zh-HANS": "对话",
-          "zh-HANT": "對話"
+          "zh-HANT": "對話",
+          "sq": "bisedë",
+          "sh": "razgovor",
+          "ar": "محادثة"
         }
       },
       {
@@ -607,7 +688,10 @@
           "he": "יומן",
           "ko": "캘린더",
           "zh-HANS": "日历",
-          "zh-HANT": "行事曆"
+          "zh-HANT": "行事曆",
+          "sq": "kalendar",
+          "sh": "kalendar",
+          "ar": "التقويم"
         }
       },
       {
@@ -626,7 +710,10 @@
           "he": "גישה",
           "ko": "접근",
           "zh-HANS": "访问",
-          "zh-HANT": "存取"
+          "zh-HANT": "存取",
+          "sq": "qasje",
+          "sh": "pristup",
+          "ar": "الوصول"
         }
       },
       {
@@ -645,7 +732,10 @@
           "he": "לחפש",
           "ko": "검색",
           "zh-HANS": "搜索",
-          "zh-HANT": "搜尋"
+          "zh-HANT": "搜尋",
+          "sq": "kërko",
+          "sh": "pretražiti",
+          "ar": "بحث"
         }
       },
       {
@@ -664,7 +754,10 @@
           "he": "לגלות",
           "ko": "둘러보다",
           "zh-HANS": "探索",
-          "zh-HANT": "探索"
+          "zh-HANT": "探索",
+          "sq": "zbulo",
+          "sh": "otkriti",
+          "ar": "استكشاف"
         }
       },
       {
@@ -683,7 +776,10 @@
           "he": "הכול",
           "ko": "전체",
           "zh-HANS": "全部",
-          "zh-HANT": "全部"
+          "zh-HANT": "全部",
+          "sq": "të gjitha",
+          "sh": "sve",
+          "ar": "الكل"
         }
       },
       {
@@ -702,7 +798,10 @@
           "he": "מפות",
           "ko": "지도",
           "zh-HANS": "地图",
-          "zh-HANT": "地圖"
+          "zh-HANT": "地圖",
+          "sq": "Hartat",
+          "sh": "Karte",
+          "ar": "الخرائط"
         }
       },
       {
@@ -720,7 +819,10 @@
           "he": "כספומט",
           "ko": "ATM",
           "zh-HANS": "自动取款机",
-          "zh-HANT": "自動提款機"
+          "zh-HANT": "自動提款機",
+          "sq": "bankomat",
+          "sh": "bankomat",
+          "ar": "صراف آلي"
         }
       },
       {
@@ -738,7 +840,10 @@
           "he": "אפליקציה",
           "ko": "앱",
           "zh-HANS": "应用",
-          "zh-HANT": "App"
+          "zh-HANT": "App",
+          "sq": "aplikacion",
+          "sh": "aplikacija",
+          "ar": "تطبيق"
         }
       },
       {
@@ -756,7 +861,10 @@
           "he": "איכות האוויר",
           "ko": "공기질",
           "zh-HANS": "空气质量",
-          "zh-HANT": "空氣品質"
+          "zh-HANT": "空氣品質",
+          "sq": "cilësia e ajrit",
+          "sh": "kvalitet zraka",
+          "ar": "جودة الهواء"
         }
       },
       {
@@ -775,7 +883,10 @@
           "he": "להקיש",
           "ko": "탭하다",
           "zh-HANS": "轻点",
-          "zh-HANT": "點一下"
+          "zh-HANT": "點一下",
+          "sq": "prek",
+          "sh": "dodirnuti",
+          "ar": "اضغط"
         }
       },
       {
@@ -794,7 +905,10 @@
           "he": "מקום",
           "ko": "장소",
           "zh-HANS": "地点",
-          "zh-HANT": "地點"
+          "zh-HANT": "地點",
+          "sq": "vend",
+          "sh": "mjesto",
+          "ar": "مكان"
         }
       },
       {
@@ -813,7 +927,10 @@
           "he": "מקומות כפולים",
           "ko": "중복된 장소",
           "zh-HANS": "重复的地点",
-          "zh-HANT": "重複的地點"
+          "zh-HANT": "重複的地點",
+          "sq": "vende të dyfishta",
+          "sh": "dvostruka mjesta",
+          "ar": "أماكن مكررة"
         }
       },
       {
@@ -832,7 +949,10 @@
           "he": "מיקום",
           "ko": "위치",
           "zh-HANS": "位置",
-          "zh-HANT": "位置"
+          "zh-HANT": "位置",
+          "sq": "vendndodhje",
+          "sh": "lokacija",
+          "ar": "الموقع"
         }
       },
       {
@@ -851,7 +971,10 @@
           "he": "פועל/כבוי",
           "ko": "켬/끔",
           "zh-HANS": "开/关",
-          "zh-HANT": "開啟/關閉"
+          "zh-HANT": "開啟/關閉",
+          "sq": "Aktiv/Joaktiv",
+          "sh": "Uključeno/Isključeno",
+          "ar": "تشغيل/إيقاف"
         }
       },
       {
@@ -870,7 +993,10 @@
           "he": "כן",
           "ko": "네",
           "zh-HANS": "是",
-          "zh-HANT": "是"
+          "zh-HANT": "是",
+          "sq": "Po",
+          "sh": "Da",
+          "ar": "نعم"
         }
       },
       {
@@ -889,7 +1015,10 @@
           "he": "לא",
           "ko": "아니요",
           "zh-HANS": "否",
-          "zh-HANT": "否"
+          "zh-HANT": "否",
+          "sq": "Jo",
+          "sh": "Ne",
+          "ar": "لا"
         }
       },
       {
@@ -908,7 +1037,10 @@
           "he": "מקסימום",
           "ko": "최고",
           "zh-HANS": "最高",
-          "zh-HANT": "最高"
+          "zh-HANT": "最高",
+          "sq": "Maks",
+          "sh": "Maks",
+          "ar": "العظمى"
         }
       },
       {
@@ -927,7 +1059,10 @@
           "he": "מינימום",
           "ko": "최저",
           "zh-HANS": "最低",
-          "zh-HANT": "最低"
+          "zh-HANT": "最低",
+          "sq": "Min",
+          "sh": "Min",
+          "ar": "الصغرى"
         }
       },
       {
@@ -946,7 +1081,10 @@
           "he": "מלא",
           "ko": "가득 참",
           "zh-HANS": "已满",
-          "zh-HANT": "滿"
+          "zh-HANT": "滿",
+          "sq": "Plot",
+          "sh": "Popunjeno",
+          "ar": "ممتلئ"
         }
       },
       {
@@ -965,7 +1103,10 @@
           "he": "קיוסק",
           "ko": "매점",
           "zh-HANS": "报刊亭",
-          "zh-HANT": "報攤"
+          "zh-HANT": "報攤",
+          "sq": "kiosk",
+          "sh": "kiosk",
+          "ar": "كشك"
         }
       },
       {
@@ -984,7 +1125,10 @@
           "he": "החדשים תחילה",
           "ko": "최신 순",
           "zh-HANS": "最新优先",
-          "zh-HANT": "最新優先"
+          "zh-HANT": "最新優先",
+          "sq": "Më të rejat së pari",
+          "sh": "Najnovije prvo",
+          "ar": "الأحدث أولاً"
         }
       },
       {
@@ -1003,7 +1147,10 @@
           "he": "הישנים תחילה",
           "ko": "오래된 순",
           "zh-HANS": "最早发布优先",
-          "zh-HANT": "最早發布優先"
+          "zh-HANT": "最早發布優先",
+          "sq": "Më të vjetrat së pari",
+          "sh": "Najstarije prvo",
+          "ar": "الأقدم أولاً"
         }
       },
       {
@@ -1022,7 +1169,10 @@
           "he": "הקרובים תחילה",
           "ko": "가까운 순",
           "zh-HANS": "最近优先",
-          "zh-HANT": "最近優先"
+          "zh-HANT": "最近優先",
+          "sq": "Më të afërtat së pari",
+          "sh": "Najranije prvo",
+          "ar": "الأقرب أولاً"
         }
       },
       {
@@ -1041,7 +1191,10 @@
           "he": "הרחוקים תחילה",
           "ko": "먼 순",
           "zh-HANS": "最远优先",
-          "zh-HANT": "最遠優先"
+          "zh-HANT": "最遠優先",
+          "sq": "Më të largëtat së pari",
+          "sh": "Najkasnije prvo",
+          "ar": "الأبعد أولاً"
         }
       },
       {
@@ -1060,7 +1213,10 @@
           "he": "רובע",
           "ko": "구",
           "zh-HANS": "区",
-          "zh-HANT": "區"
+          "zh-HANT": "區",
+          "sq": "rreth",
+          "sh": "okrug",
+          "ar": "دائرة"
         }
       },
       {
@@ -1079,7 +1235,10 @@
           "he": "שכונה",
           "ko": "동",
           "zh-HANS": "街区",
-          "zh-HANT": "街區"
+          "zh-HANT": "街區",
+          "sq": "lagje",
+          "sh": "kvart",
+          "ar": "حي"
         }
       },
       {
@@ -1098,7 +1257,10 @@
           "he": "תזכורות",
           "ko": "알림",
           "zh-HANS": "提醒",
-          "zh-HANT": "提醒"
+          "zh-HANT": "提醒",
+          "sq": "kujtesa",
+          "sh": "podsjetnici",
+          "ar": "تذكيرات"
         }
       },
       {
@@ -1116,7 +1278,10 @@
           "he": "ממוצע ל-7 ימים",
           "ko": "7일 평균",
           "zh-HANS": "7天平均值",
-          "zh-HANT": "7天平均值"
+          "zh-HANT": "7天平均值",
+          "sq": "Mesatarja 7-ditore",
+          "sh": "Prosjek za 7 dana",
+          "ar": "متوسط 7 أيام"
         }
       },
       {
@@ -1134,7 +1299,10 @@
           "he": "7 הימים האחרונים",
           "ko": "최근 7일",
           "zh-HANS": "近7天",
-          "zh-HANT": "過去 7 天"
+          "zh-HANT": "過去 7 天",
+          "sq": "7 ditët e fundit",
+          "sh": "Posljednjih 7 dana",
+          "ar": "آخر 7 أيام"
         }
       },
       {
@@ -1153,7 +1321,10 @@
           "he": "בהשוואה לאתמול",
           "ko": "어제 대비",
           "zh-HANS": "较昨日",
-          "zh-HANT": "較昨日"
+          "zh-HANT": "較昨日",
+          "sq": "krahasuar me dje",
+          "sh": "u odnosu na jučer",
+          "ar": "مقارنةً بالأمس"
         }
       },
       {
@@ -1172,7 +1343,10 @@
           "he": "עד",
           "ko": "까지",
           "zh-HANS": "至",
-          "zh-HANT": "至"
+          "zh-HANT": "至",
+          "sq": "deri",
+          "sh": "do",
+          "ar": "حتى"
         }
       },
       {
@@ -1191,7 +1365,10 @@
           "he": "פנוי / פנויים",
           "ko": "남음",
           "zh-HANS": "空位",
-          "zh-HANT": "空位"
+          "zh-HANT": "空位",
+          "sq": "i lirë / të lira",
+          "sh": "slobodno",
+          "ar": "متاح"
         }
       },
       {
@@ -1210,7 +1387,10 @@
           "he": "אורגני",
           "ko": "유기성 폐기물",
           "zh-HANS": "有机",
-          "zh-HANT": "有機"
+          "zh-HANT": "有機",
+          "sq": "organike",
+          "sh": "organski",
+          "ar": "عضوي"
         }
       },
       {
@@ -1229,7 +1409,10 @@
           "he": "פסולת",
           "ko": "폐기물",
           "zh-HANS": "废弃物",
-          "zh-HANT": "廢棄物"
+          "zh-HANT": "廢棄物",
+          "sq": "mbeturina",
+          "sh": "kućni otpad",
+          "ar": "نفايات منزلية"
         }
       },
       {
@@ -1248,7 +1431,10 @@
           "he": "איסוף",
           "ko": "수거",
           "zh-HANS": "清运",
-          "zh-HANT": "清運"
+          "zh-HANT": "清運",
+          "sq": "grumbullim",
+          "sh": "odvoz",
+          "ar": "جمع"
         }
       },
       {
@@ -1267,7 +1453,10 @@
           "he": "מותר",
           "ko": "허용됨",
           "zh-HANS": "允许",
-          "zh-HANT": "允許"
+          "zh-HANT": "允許",
+          "sq": "të lejuara",
+          "sh": "dozvoljeno",
+          "ar": "مسموح"
         }
       },
       {
@@ -1286,7 +1475,10 @@
           "he": "מיקוד",
           "ko": "우편번호",
           "zh-HANS": "邮政编码",
-          "zh-HANT": "郵遞區號"
+          "zh-HANT": "郵遞區號",
+          "sq": "kod postar",
+          "sh": "poštanski broj",
+          "ar": "الرمز البريدي"
         }
       }
     ],
@@ -1303,7 +1495,10 @@
       "ru": "Address the user with ты, never вы.",
       "uk": "Address the user with ти, never ви.",
       "ko": "Write every sentence in the casual, friendly 해요체 (-요), the way youthful Korean apps talk; never use 반말, the formal -습니다, 당신, or honorific address terms, and leave the word you implicit.",
-      "pl": "Address the user with ty, never Pan, Pani or Państwo."
+      "pl": "Address the user with ty, never Pan, Pani or Państwo.",
+      "sq": "Address the user with ti and its verb forms, never ju. Write standard Albanian that readers from Kosovo, Albania and North Macedonia all use, always with ë and ç.",
+      "sh": "Write the Serbo-Croatian that Bosnian, Croatian, Montenegrin and Serbian speakers all read as their own: Latin script only, never Cyrillic, ijekavian forms like mjesto and vrijeme, and words the four standards share; where they differ, use the Bosnian word. Address the user with ti, never Vi.",
+      "ar": "Write simple Modern Standard Arabic, never a dialect, and never use tashkeel. Address the user in the masculine singular, never in the plural, write German infinitive labels as a verbal noun, while German imperatives stay imperatives, write digits as 0–9 like the numbers the app fills in, and use the Arabic comma and question mark (، ؟)."
     }
   }
 }

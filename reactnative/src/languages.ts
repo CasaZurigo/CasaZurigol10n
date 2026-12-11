@@ -1,5 +1,6 @@
 // The Android app config reads this file at build time, so it imports nothing.
 export const SUPPORTED_LOCALES = [
+  "ar",
   "de",
   "en",
   "es",
@@ -10,6 +11,8 @@ export const SUPPORTED_LOCALES = [
   "pl",
   "pt-PT",
   "ru",
+  "sh",
+  "sq",
   "tr",
   "uk",
   "zh-Hans",
@@ -20,6 +23,7 @@ export type SupportedLanguage = Lowercase<(typeof SUPPORTED_LOCALES)[number]>;
 
 // Each language's own name, as iOS writes it; Hermes has no Intl.DisplayNames.
 export const LANGUAGE_NAMES: Record<SupportedLanguage, string> = {
+  ar: "العربية",
   de: "Deutsch",
   en: "English",
   es: "español",
@@ -30,6 +34,8 @@ export const LANGUAGE_NAMES: Record<SupportedLanguage, string> = {
   pl: "polski",
   "pt-pt": "português",
   ru: "русский",
+  sh: "srpskohrvatski",
+  sq: "shqip",
   tr: "Türkçe",
   uk: "українська",
   "zh-hans": "中文",

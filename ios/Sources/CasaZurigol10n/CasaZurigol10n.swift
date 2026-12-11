@@ -41,6 +41,7 @@ extension Foundation.Bundle {
 }
 
 public enum SupportedLanguage: String, CaseIterable, Sendable {
+    case ar
     case de
     case en
     case es
@@ -51,6 +52,8 @@ public enum SupportedLanguage: String, CaseIterable, Sendable {
     case pl
     case ptPT = "pt-pt"
     case ru
+    case sh
+    case sq
     case tr
     case uk
     case zhHans = "zh-hans"
