@@ -1,4 +1,4 @@
-import { getLocales } from "expo-localization";
+import { getLocales, type Locale } from "expo-localization";
 
 import ar from "../../translations/reactnative/ar.json";
 import bs from "../../translations/reactnative/bs.json";
@@ -72,14 +72,18 @@ function supportedLanguage(locale: string): SupportedLanguage | undefined {
     : undefined;
 }
 
-export function preferredLanguages(): SupportedLanguage[] {
-  return getLocales().flatMap(
+export function preferredLanguages(
+  locales: Locale[] = getLocales(),
+): SupportedLanguage[] {
+  return locales.flatMap(
     ({ languageTag }) => supportedLanguage(languageTag) ?? [],
   );
 }
 
-export function currentLanguage(): SupportedLanguage {
-  return preferredLanguages()[0] ?? SOURCE_LANGUAGE;
+export function currentLanguage(
+  locales: Locale[] = getLocales(),
+): SupportedLanguage {
+  return preferredLanguages(locales)[0] ?? SOURCE_LANGUAGE;
 }
 
 function translate(key: string): string {
