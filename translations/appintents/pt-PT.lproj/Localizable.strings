@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld locais";
 "${target} öffnen" = "Abrir ${target}";
+"Deine Postleitzahl für das Wetter." = "O teu código postal para o tempo.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "O teu código postal para o calendário de recolha de reciclagem.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "Define para que código postal o widget mostra o tempo.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Define que fontes de notícias são mostradas no widget.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "Define que tipos de locais são mostrados no widget.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Define que tipos de reciclagem são mostrados no widget.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "Escolhe os tipos de locais que queres ver.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "Escolhe os tipos de reciclagem que queres ver.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Escolhe os tipos de eventos que queres ver.";
+"Wetter" = "Tempo";
