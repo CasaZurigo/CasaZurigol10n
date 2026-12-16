@@ -208,6 +208,30 @@
         }
       },
       {
+        "term": "Wetter",
+        "note": "the weather, as in the app's Weather screen",
+        "translations": {
+          "en": "weather",
+          "fr": "météo",
+          "es": "el tiempo",
+          "it": "meteo",
+          "pt-PT": "tempo",
+          "pl": "pogoda",
+          "tr": "hava durumu",
+          "ru": "погода",
+          "uk": "погода",
+          "he": "מזג אוויר",
+          "ko": "날씨",
+          "zh-HANS": "天气",
+          "zh-HANT": "天氣",
+          "sq": "moti",
+          "hr": "vrijeme",
+          "bs": "vrijeme",
+          "sr": "време",
+          "ar": "الطقس"
+        }
+      },
+      {
         "term": "Startseite",
         "note": "the Home tab, a name that keeps its capital letter",
         "translations": {
