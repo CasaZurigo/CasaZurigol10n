@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld luoghi";
 "${target} öffnen" = "Apri ${target}";
+"Deine Postleitzahl für das Wetter." = "Il tuo codice postale per il meteo.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "Il tuo codice postale per il calendario della raccolta.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "Imposta per quale codice postale il widget mostra il meteo.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Scegli quali fonti di notizie mostrare nel widget.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "Scegli quali tipi di luoghi mostrare nel widget.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Scegli quali tipi di riciclaggio mostrare nel widget.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "Scegli i tipi di luoghi che vuoi vedere.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "Scegli i tipi di riciclaggio che vuoi vedere.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Scegli i tipi di eventi che vuoi vedere.";
+"Wetter" = "Meteo";

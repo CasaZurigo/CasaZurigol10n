@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld Orte";
 "${target} öffnen" = "${target} öffnen";
+"Deine Postleitzahl für das Wetter." = "Deine Postleitzahl für das Wetter.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "Deine Postleitzahl für den Recycling-Abholplan.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "Lege fest, für welche Postleitzahl das Widget das Wetter zeigt.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "Lege fest, welche Ortstypen im Widget angezeigt werden.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Lege fest, welche Recyclingtypen im Widget angezeigt werden.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "Wähle die Ortstypen aus, die du sehen möchtest.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "Wähle die Recyclingtypen aus, die du sehen möchtest.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Wähle die Veranstaltungstypen aus, die du sehen möchtest.";
+"Wetter" = "Wetter";

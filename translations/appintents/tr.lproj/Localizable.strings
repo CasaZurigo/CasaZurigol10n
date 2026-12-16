@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld yer";
 "${target} öffnen" = "${target} öğesini aç";
+"Deine Postleitzahl für das Wetter." = "Hava durumu için posta kodun.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "Geri dönüşüm toplama planı için posta kodun.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "Widget'ın hangi posta kodu için hava durumunu göstereceğini belirle.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Widget'ta hangi haber kaynaklarının gösterileceğini belirle.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "Widget'ta hangi yer türlerinin gösterileceğini belirle.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Widget'ta hangi geri dönüşüm türlerinin gösterileceğini belirle.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "Görmek istediğin yer türlerini seç.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "Görmek istediğin geri dönüşüm türlerini seç.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Görmek istediğin etkinlik türlerini seç.";
+"Wetter" = "Hava durumu";

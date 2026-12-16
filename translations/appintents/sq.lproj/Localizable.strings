@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld vende";
 "${target} öffnen" = "Hap ${target}";
+"Deine Postleitzahl für das Wetter." = "Kodi yt postar për motin.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "Kodi yt postar për planin e grumbullimit të riciklimit.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "Cakto kodin postar për të cilin widget-i tregon motin.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Përcakto cilat burime lajmesh shfaqen në widget.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "Përcakto cilat lloje vendesh shfaqen në widget.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Përcakto cilat lloje të riciklimit shfaqen në widget.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "Zgjidh llojet e vendeve që dëshiron të shohësh.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "Zgjidh llojet e riciklimit që dëshiron të shohësh.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Zgjidh llojet e ngjarjeve që dëshiron të shohësh.";
+"Wetter" = "Moti";

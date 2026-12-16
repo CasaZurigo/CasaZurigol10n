@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld מקומות";
 "${target} öffnen" = "פתח את ${target}";
+"Deine Postleitzahl für das Wetter." = "המיקוד שלך למזג האוויר.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "המיקוד שלך ללוח איסוף המחזור.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "הגדר עבור איזה מיקוד הווידג'ט יציג את מזג האוויר.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "הגדר אילו מקורות חדשות יוצגו בווידג'ט.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "הגדר אילו סוגי מקומות יוצגו בווידג'ט.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "הגדר אילו סוגי מיחזור יוצגו בווידג'ט.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "בחר את סוגי המקומות שאתה רוצה לראות.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "בחר את סוגי המיחזור שאתה רוצה לראות.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "בחר את סוגי האירועים שאתה רוצה לראות.";
+"Wetter" = "מזג אוויר";

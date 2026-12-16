@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld مكان";
 "${target} öffnen" = "فتح ${target}";
+"Deine Postleitzahl für das Wetter." = "رمزك البريدي للطقس.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "رمزك البريدي لجدول جمع إعادة التدوير.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "حدد الرمز البريدي الذي تعرض الأداة الطقس له.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "حدد مصادر الأخبار التي تُعرض في الأداة المصغرة.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "حدد أنواع الأماكن التي تُعرض في الأداة المصغرة.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "حدد أنواع إعادة التدوير التي تُعرض في الأداة المصغرة.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "اختر أنواع الأماكن التي تريد رؤيتها.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "اختر أنواع إعادة التدوير التي تريد رؤيتها.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "اختر أنواع الفعاليات التي تريد رؤيتها.";
+"Wetter" = "الطقس";

@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld 個地點";
 "${target} öffnen" = "開啟 ${target}";
+"Deine Postleitzahl für das Wetter." = "你查看天氣的郵遞區號。";
 "Deine Postleitzahl für den Recycling-Abholplan." = "你的回收清運時間表郵遞區號。";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "設定小工具要顯示哪個郵遞區號的天氣。";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "設定小工具中要顯示哪些新聞來源。";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "設定小工具中要顯示哪些地點類型。";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "設定小工具中要顯示哪些回收類型。";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "選擇你想查看的地點類型。";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "選擇你想查看的回收類型。";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "選擇你想查看的活動類型。";
+"Wetter" = "天氣";

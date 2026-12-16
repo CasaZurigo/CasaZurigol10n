@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld места";
 "${target} öffnen" = "Отвори ${target}";
+"Deine Postleitzahl für das Wetter." = "Твој поштански број за временску прогнозу.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "Твој поштански број за распоред одвоза рециклажног отпада.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "Постави поштански број за који виџет приказује временску прогнозу.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Одреди који извори вести се приказују у виџету.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "Одреди који типови места се приказују у виџету.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Одреди које врсте рециклирања се приказују у виџету.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "Изабери типове места које желиш да видиш.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "Изабери типове рециклирања које желиш да видиш.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Изабери типове догађаја које желиш да видиш.";
+"Wetter" = "Време";

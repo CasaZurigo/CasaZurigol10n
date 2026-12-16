@@ -1,6 +1,8 @@
 "%lld Orte" = "%lld місць";
 "${target} öffnen" = "Відкрити ${target}";
+"Deine Postleitzahl für das Wetter." = "Твій поштовий індекс для погоди.";
 "Deine Postleitzahl für den Recycling-Abholplan." = "Твій поштовий індекс для графіка вивезення.";
+"Lege fest, für welche Postleitzahl das Widget das Wetter zeigt." = "Вкажи, для якого поштового індексу віджет показує погоду.";
 "Lege fest, welche Nachrichtenquellen im Widget angezeigt werden." = "Визнач, які джерела новин показуватимуться у віджеті.";
 "Lege fest, welche Ortstypen im Widget angezeigt werden." = "Визнач, які типи місць показуватимуться у віджеті.";
 "Lege fest, welche Recyclingtypen im Widget angezeigt werden." = "Визнач, які типи переробки показуватимуться у віджеті.";
@@ -28,3 +30,4 @@
 "Wähle die Ortstypen aus, die du sehen möchtest." = "Вибери типи місць, які ти хочеш бачити.";
 "Wähle die Recyclingtypen aus, die du sehen möchtest." = "Вибери типи переробки, які ти хочеш бачити.";
 "Wähle die Veranstaltungstypen aus, die du sehen möchtest." = "Вибери типи подій, які ти хочеш бачити.";
+"Wetter" = "Погода";
