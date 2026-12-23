@@ -5,6 +5,7 @@
 "%@ Einträge hier" = "%@ wpisów tutaj";
 "%@ frei" = "%@ wolnych";
 "%@ Gesamt" = "%@ Razem";
+"%@ geschlossene Orte hier" = "%@ zamkniętych miejsc tutaj";
 "%@ Grad" = "%@ stopni";
 "%@ gratis" = "%@ za darmo";
 "%@ im Vergleich zu gestern" = "%@ w porównaniu z wczoraj";
@@ -153,6 +154,7 @@
 "Gerade jetzt in der Stadt" = "Właśnie teraz w mieście";
 "Gesamt" = "Suma";
 "Geschäftsbedingungen von CasaZurich einsehen" = "Zobacz warunki handlowe CasaZurich";
+"Geschlossen" = "Zamknięte";
 "Geselligkeit" = "Towarzystwo";
 "Gewitter" = "Burza";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "Wpisz kod pocztowy, aby włączyć powiadomienia o recyklingu.";

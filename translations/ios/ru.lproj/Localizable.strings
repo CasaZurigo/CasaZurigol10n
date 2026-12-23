@@ -5,6 +5,7 @@
 "%@ Einträge hier" = "%@ записей здесь";
 "%@ frei" = "%@ свободно";
 "%@ Gesamt" = "%@ Всего";
+"%@ geschlossene Orte hier" = "%@ закрытых мест здесь";
 "%@ Grad" = "%@ градусов";
 "%@ gratis" = "%@ бесплатно";
 "%@ im Vergleich zu gestern" = "%@ по сравнению со вчерашним днём";
@@ -153,6 +154,7 @@
 "Gerade jetzt in der Stadt" = "Прямо сейчас в городе";
 "Gesamt" = "Итого";
 "Geschäftsbedingungen von CasaZurich einsehen" = "Ознакомиться с условиями использования CasaZurich";
+"Geschlossen" = "Закрыто";
 "Geselligkeit" = "Общение";
 "Gewitter" = "Гроза";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "Введи почтовый индекс, чтобы включить уведомления о переработке отходов.";
