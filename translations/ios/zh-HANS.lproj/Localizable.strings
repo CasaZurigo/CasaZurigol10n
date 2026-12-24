@@ -5,6 +5,7 @@
 "%@ Einträge hier" = "此处有 %1$@ 个条目";
 "%@ frei" = "%@ 空位";
 "%@ Gesamt" = "%@ 总计";
+"%@ geschlossene Orte hier" = "此处有 %@ 个已关闭的地点";
 "%@ Grad" = "%@ 度";
 "%@ gratis" = "%@ 免费";
 "%@ im Vergleich zu gestern" = "%@ 与昨天相比";
@@ -153,6 +154,7 @@
 "Gerade jetzt in der Stadt" = "此刻在城里";
 "Gesamt" = "总计";
 "Geschäftsbedingungen von CasaZurich einsehen" = "查看CasaZurich服务条款";
+"Geschlossen" = "已关闭";
 "Geselligkeit" = "社交";
 "Gewitter" = "雷雨";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "输入邮政编码，以启用回收通知。";

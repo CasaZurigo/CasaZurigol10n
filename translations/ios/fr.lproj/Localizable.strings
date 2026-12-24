@@ -5,6 +5,7 @@
 "%@ Einträge hier" = "%@ entrées ici";
 "%@ frei" = "%@ libres";
 "%@ Gesamt" = "%@ Total";
+"%@ geschlossene Orte hier" = "%@ lieux fermés ici";
 "%@ Grad" = "%@ degrés";
 "%@ gratis" = "%@ gratuit";
 "%@ im Vergleich zu gestern" = "%@ par rapport à hier";
@@ -153,6 +154,7 @@
 "Gerade jetzt in der Stadt" = "En ce moment même en ville";
 "Gesamt" = "Total";
 "Geschäftsbedingungen von CasaZurich einsehen" = "Consulter les conditions générales de CasaZurich";
+"Geschlossen" = "Fermé";
 "Geselligkeit" = "Convivialité";
 "Gewitter" = "Orage";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "Saisis un code postal pour activer les notifications pour le recyclage.";

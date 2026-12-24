@@ -5,6 +5,7 @@
 "%@ Einträge hier" = "%@ записів тут";
 "%@ frei" = "%@ вільно";
 "%@ Gesamt" = "%@ Всього";
+"%@ geschlossene Orte hier" = "%@ закритих місць тут";
 "%@ Grad" = "%@ градусів";
 "%@ gratis" = "%@ безкоштовно";
 "%@ im Vergleich zu gestern" = "%@ порівняно з учора";
@@ -153,6 +154,7 @@
 "Gerade jetzt in der Stadt" = "Саме зараз у місті";
 "Gesamt" = "Усього";
 "Geschäftsbedingungen von CasaZurich einsehen" = "Ознайомитися з умовами надання послуг CasaZurich";
+"Geschlossen" = "Закрито";
 "Geselligkeit" = "Товариськість";
 "Gewitter" = "Гроза";
 "Gib eine Postleitzahl ein, um Benachrichtigungen zum Recycling zu aktivieren." = "Введи поштовий індекс, щоб увімкнути сповіщення про переробку.";
